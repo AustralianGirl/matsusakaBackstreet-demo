@@ -1,0 +1,1609 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Japanese BBQ Matsusaka Backstreet | All-You-Can-Eat Yakiniku in Haymarket, Sydney</title>
+<meta name="description" content="All-you-can-eat Japanese BBQ in Haymarket's Chinatown, Sydney. Standard & Premium Wagyu courses, Halal certified meat. Lunch from $39.8, Dinner from $49.8 (90 min).">
+<meta name="theme-color" content="#16110e">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   DESIGN TOKENS — colours / fonts / radii (edit here to re-theme)
+   ========================================================= */
+:root{
+  --bg:#16110e;          /* charcoal (grill) */
+  --surface:#fbf7f2;     /* warm paper */
+  --surface-2:#f3ece3;
+  --ink:#1f1814;
+  --ink-soft:#5e534b;
+  --line:#e6ddd2;
+  --ember:#d9481e;       /* primary accent: ember / flame */
+  --ember-dark:#b53a15;
+  --gold:#e3a74b;
+  --halal:#1f7a4d;
+  --radius:18px;
+  --radius-sm:12px;
+  --shadow:0 10px 30px -12px rgba(31,24,20,.25);
+  --font-display:"DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-body:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --display-weight:400;
+  --header-h:64px;
+  --cta-h:72px;
+}
+/* Japanese / Chinese: system CJK fonts (no heavy web-font download) */
+html:lang(ja){
+  --font-display:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP",sans-serif;
+  --font-body:Inter,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo","Noto Sans JP",sans-serif;
+  --display-weight:700;
+}
+html:lang(zh-Hans){
+  --font-display:"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;
+  --font-body:Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC","Hiragino Sans GB",sans-serif;
+  --display-weight:700;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 8px);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font-body);color:var(--ink);background:var(--surface);line-height:1.6;font-size:16px;
+  padding-bottom:calc(var(--cta-h) + env(safe-area-inset-bottom))}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;margin:0}
+h2{font-family:var(--font-display);font-weight:var(--display-weight);font-size:clamp(2rem,6vw,2.8rem);letter-spacing:-.01em}
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(zh-Hans) h1,html:lang(zh-Hans) h2,html:lang(zh-Hans) h3{letter-spacing:.02em;line-height:1.3}
+html:lang(ja) h2,html:lang(zh-Hans) h2{font-size:clamp(1.7rem,5.4vw,2.4rem)}
+html:lang(ja) :is(h1,h2,h3,p){word-break:auto-phrase}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
+.section{padding:72px 0}
+.section-head{margin-bottom:28px}
+.section-head p{color:var(--ink-soft);margin:.6rem 0 0;max-width:560px}
+.icon{width:1.25em;height:1.25em;flex:none}
+:focus-visible{outline:3px solid var(--gold)!important;outline-offset:3px;border-radius:6px}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:52px;padding:0 24px;border-radius:999px;
+  font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s, background .15s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--ember);color:#fff;box-shadow:0 8px 24px -8px rgba(217,72,30,.7)}
+.btn-primary:hover{background:var(--ember-dark)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn-outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--ink)}
+.btn-sm{min-height:42px;padding:0 18px;font-size:.92rem}
+
+/* ---------- Header ---------- */
+.header{position:fixed;inset:0 0 auto 0;height:var(--header-h);z-index:50;display:flex;align-items:center;transition:background .25s, box-shadow .25s}
+.header.scrolled{background:rgba(22,17,14,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;min-width:0}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--ember);display:grid;place-items:center;flex:none}
+.brand-badge{display:grid;place-items:center;flex:none;background:#f6efe4;border-radius:10px;padding:3px 7px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.brand-logo{height:32px;width:auto;display:block}
+.brand-name{font-family:"DM Serif Display",Georgia,serif;font-size:1.1rem;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.brand-name small{display:block;font-family:var(--font-body);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.header-actions{display:flex;align-items:center;gap:14px;flex:none}
+.nav{display:none;gap:26px}
+.nav a{color:rgba(255,255,255,.82);text-decoration:none;font-weight:500;font-size:.95rem}
+.nav a:hover{color:#fff}
+.header .btn-sm{display:none}
+.lang-switch{display:flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.lang-switch button{all:unset;cursor:pointer;font:600 .78rem/1 var(--font-body);color:rgba(255,255,255,.82);padding:7px 10px;border-radius:999px;white-space:nowrap}
+.lang-switch button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.lang-select{appearance:none;-webkit-appearance:none;cursor:pointer;color:#fff;font:600 .8rem/1 var(--font-body);
+  padding:9px 26px 9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.1) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 10px center/10px}
+.lang-select option{color:#1f1814}
+.lang-switch{display:none}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:calc(100svh - var(--cta-h));display:flex;align-items:flex-end;color:#fff;background:var(--bg);overflow:hidden;
+  padding:calc(var(--header-h) + 40px) 0 56px}
+.hero-media{position:absolute;inset:0;background:
+   radial-gradient(120% 70% at 80% 10%, rgba(227,167,75,.35), transparent 60%),
+   radial-gradient(90% 60% at 10% 100%, rgba(217,72,30,.55), transparent 60%),
+   repeating-linear-gradient(135deg, rgba(255,255,255,.035) 0 2px, transparent 2px 16px),
+   var(--bg)}
+.hero-media img,.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* Phones: zoom from the bottom so the clip's built-in caption sits off-screen and the meat fills the view */
+@media (max-width:899px){.hero-media video,.hero-media img{transform:scale(1.75);transform-origin:50% 100%}}
+/* Desktop: crop toward the lower part of the clip so its built-in caption stays out of view */
+@media (min-width:900px){.hero-media video,.hero-media img{object-position:50% 72%}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(22,17,14,.35) 0%, rgba(22,17,14,.2) 40%, rgba(22,17,14,.92) 100%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:600;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.chip.halal{background:rgba(31,122,77,.9);border-color:transparent}
+.chip.accent{background:rgba(227,167,75,.95);color:var(--ink);border-color:transparent}
+.hero h1{font-family:var(--font-display);font-weight:var(--display-weight);font-size:clamp(2.6rem,11vw,5.2rem);letter-spacing:-.015em;max-width:14ch}
+html:lang(ja) .hero h1,html:lang(zh-Hans) .hero h1{font-size:clamp(2.1rem,9vw,4.2rem);max-width:none}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-lead{font-size:clamp(1.02rem,3.6vw,1.2rem);color:rgba(255,255,255,.85);max-width:540px;margin:18px 0 28px}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;max-width:420px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:24px;font-size:.9rem;color:rgba(255,255,255,.75)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.open-dot{width:8px;height:8px;border-radius:50%;background:#7c8a83;flex:none}
+.open-dot.on{background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+
+/* ---------- Highlights: one info bar (2×2 phones, 4 across desktop) ---------- */
+.highlights{margin-top:-36px;position:relative;z-index:2;padding-bottom:56px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.stat{background:#fff;display:flex;align-items:center;gap:12px;padding:16px 14px;min-width:0}
+.stat-icon{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;background:#fdeee8;color:var(--ember)}
+.stat.is-halal .stat-icon{background:#e3f3ea;color:var(--halal)}
+.stat-label{display:block;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.stat-value{display:block;font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.4rem;line-height:1.15;white-space:nowrap}
+.stat-value small{font-family:var(--font-body);font-size:.72rem;color:var(--ink-soft)}
+.card-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#fdeee8;color:var(--ember);flex:none}
+
+/* ---------- Promo (poster) ---------- */
+.promo{background:var(--bg);color:#fff;overflow:hidden}
+.promo-grid{display:grid;gap:32px;align-items:center}
+.promo-poster{all:unset;cursor:zoom-in;display:block;justify-self:center;width:100%;max-width:420px;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.08);transform:rotate(-1.5deg);transition:transform .25s}
+.promo-poster:hover{transform:rotate(0) scale(1.01)}
+.promo-poster img{width:100%;height:auto}
+.promo h2{color:#fff;margin-top:6px}
+.promo-text{color:rgba(255,255,255,.78);margin:14px 0 22px;max-width:480px}
+.promo-points{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.promo-points li{display:flex;gap:10px;align-items:center}
+.promo-points .icon{color:var(--gold)}
+.promo .eyebrow{color:var(--gold)}
+.promo-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- Menu ---------- */
+.menu{background:var(--surface-2)}
+/* "Two ways to eat" choice cards */
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 8px}
+.way{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px;border-radius:var(--radius);
+  background:#fff;border:2px solid var(--line);transition:border-color .15s,background .15s,transform .15s}
+.way:hover{transform:translateY(-1px)}
+.way .way-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none;background:#fdeee8;color:var(--ember)}
+.way.alt .way-icon{background:#fff2d9;color:#d97706}
+.way b{display:block;font-size:1rem;line-height:1.25}
+.way span.sub{display:block;font-size:.8rem;color:var(--ink-soft);line-height:1.35;margin-top:2px}
+.way[aria-pressed="true"]{border-color:var(--ember);background:#fff7f3}
+.way.alt[aria-pressed="true"]{border-color:#d97706;background:#fffaf0}
+@media (max-width:420px){.way{flex-direction:column;align-items:flex-start;gap:8px;padding:12px}}
+.tabs{position:sticky;top:var(--header-h);z-index:10;margin:0 -20px 24px;padding:10px 20px;background:var(--surface-2);
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);
+  font:600 .95rem var(--font-body);display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:all .15s}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel[hidden]{display:none}
+.panel-intro{display:grid;gap:16px;margin-bottom:24px}
+.panel-intro h3{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.8rem}
+.panel-intro p{margin:6px 0 0;color:var(--ink-soft)}
+.price-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.price-pill{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;line-height:1.3}
+.price-pill b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.35rem;color:var(--ember)}
+.price-pill span{font-size:.8rem;color:var(--ink-soft)}
+.menu-sheet{margin:0 0 24px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.groups + .menu-sheet{margin:24px 0 0}
+.menu-sheet button{all:unset;cursor:zoom-in;display:block;width:100%}
+.menu-sheet img{width:100%;height:auto}
+.menu-sheet figcaption{font-size:.85rem;color:var(--ink-soft);padding:10px 14px}
+.groups{display:grid;gap:16px}
+.group{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.group h4{margin:0 0 12px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+.items{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.items.compact{grid-template-columns:1fr 1fr;gap:0 16px}
+.items.compact li{padding:8px 0;border-top:1px dashed var(--line);font-size:.95rem;font-weight:600;line-height:1.35}
+.items.compact li:nth-child(-n+2){border-top:0}
+.items.compact small{display:block;font-size:.74rem;font-weight:400;color:var(--ink-soft);margin-top:2px}
+.group-note{font-size:.8rem;color:var(--ink-soft);margin:10px 0 0}
+.item{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:1px dashed var(--line)}
+.item:first-child{border-top:0}
+.thumb{width:64px;height:64px;border-radius:12px;flex:none;overflow:hidden;display:grid;place-items:center;color:rgba(255,255,255,.9);
+  background:linear-gradient(135deg,#3a2a20,#7a3418)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.item-body{flex:1;min-width:0}
+.item-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.item-name{font-weight:600}
+.item-price{font-weight:700;color:var(--ember);white-space:nowrap}
+.item-desc{font-size:.88rem;color:var(--ink-soft);margin:2px 0 0}
+.tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;background:#fdeee8;color:var(--ember-dark);margin-left:6px;vertical-align:middle}
+.menu-note{font-size:.85rem;color:var(--ink-soft);margin-top:20px}
+
+/* Buffet courses (Standard / Special) */
+.course{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.course .course-tags{margin:0 0 14px}
+
+/* Segmented switcher: Standard / Premium, drink categories */
+.seg{display:flex;gap:6px;padding:5px;margin:0 0 18px;background:#fff;border:1px solid var(--line);border-radius:999px;
+  overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.seg::-webkit-scrollbar{display:none}
+.seg button{all:unset;cursor:pointer;flex:1 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;font-size:.95rem;white-space:nowrap;color:var(--ink);transition:background .15s,color .15s}
+.seg.scroll button{flex:0 0 auto;font-size:.9rem;padding:0 16px}
+.seg button small{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.05rem;color:var(--ember)}
+.seg button[aria-selected="true"]{background:var(--ember);color:#fff}
+.seg button[aria-selected="true"] small{color:#fff}
+.seg button.featured[aria-selected="true"]{background:var(--bg);color:var(--gold)}
+.seg button.featured[aria-selected="true"] small{color:var(--gold)}
+
+/* Drink cards */
+.drink-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.drink{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.drink img,.drink-ph{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--surface-2)}
+.drink-ph{display:grid;place-items:center;color:var(--ink-soft)}
+.drink-body{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
+.drink h4{margin:0;font-size:.9rem;line-height:1.3}
+.drink small{font-size:.72rem;color:var(--ink-soft);margin-top:2px}
+.drink-price{margin:auto 0 0;padding-top:6px;font-weight:700;color:var(--ember);font-size:.9rem}
+
+/* Social links */
+.social-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.social-row .btn{width:100%;padding:0 12px}
+.footer-social{display:flex;gap:10px;margin-top:10px}
+.footer-social a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}
+.footer-social a:hover{background:rgba(255,255,255,.16)}
+.course.featured{background:var(--bg);color:#fff;border-color:var(--bg);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.course.featured::before{content:"";position:absolute;inset:-40% -30% auto auto;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle, rgba(227,167,75,.22), transparent 65%);pointer-events:none}
+.course-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
+.course.featured .course-eyebrow{color:var(--gold)}
+.course-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.course-name{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.55rem;line-height:1.2;margin-top:2px}
+.course-badge{font-size:.75rem;font-weight:700;padding:5px 11px;border-radius:999px;background:#fdeee8;color:var(--ember-dark);white-space:nowrap}
+.course.featured .course-badge{background:var(--gold);color:var(--ink)}
+.course-sum{font-size:.9rem;color:var(--ink-soft);margin:8px 0 14px}
+.course.featured .course-sum{color:rgba(255,255,255,.75)}
+.course-prices{list-style:none;margin:0;padding:0}
+.course-prices li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.course.featured .course-prices li{border-color:rgba(255,255,255,.14)}
+.cp-label{font-weight:600;font-size:.92rem;line-height:1.35}
+.cp-kids{display:block;font-size:.76rem;color:var(--ink-soft);font-weight:400}
+.course.featured .cp-kids{color:rgba(255,255,255,.6)}
+.cp-price{font-family:"DM Serif Display",Georgia,serif;font-size:1.5rem;color:var(--ember);line-height:1;white-space:nowrap}
+.course.featured .cp-price{color:var(--gold);font-size:2.2rem}
+.course-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.course-tags span{font-size:.8rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--surface-2)}
+.course.featured .course-tags span{background:rgba(255,255,255,.08);border:1px solid rgba(227,167,75,.35);color:#f6dcb0}
+.menu-sub{margin:36px 0 14px}
+.menu-sub h3{font-family:var(--font-display);font-weight:var(--display-weight);font-size:1.35rem;display:flex;align-items:center;gap:10px}
+.menu-sub h3 .dot{width:10px;height:10px;border-radius:50%;background:var(--ember);flex:none}
+.menu-sub h3 .dot.gold{background:var(--gold)}
+.menu-sub p{margin:4px 0 0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Featured block (e.g. Build Your Own Udon) */
+.feature{display:grid;background:var(--bg);color:#fff;border-radius:var(--radius);overflow:hidden;margin-bottom:24px;box-shadow:var(--shadow)}
+.feature-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:6/5}
+.feature-body{padding:22px}
+.feature-badge{display:inline-block;background:var(--gold);color:var(--ink);font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;letter-spacing:.08em;text-transform:uppercase}
+.feature h3{font-family:var(--font-display);font-weight:var(--display-weight);font-size:clamp(1.7rem,5vw,2.2rem);margin:12px 0 6px}
+.feature-text{color:rgba(255,255,255,.75);margin:0 0 14px}
+.feature-list{list-style:none;margin:0;padding:0}
+.feature-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14);font-weight:600}
+.feature-list b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.4rem;color:var(--gold)}
+.feature-list small{display:block;font-size:.74rem;font-weight:400;color:rgba(255,255,255,.55)}
+
+/* ---------- Booking ---------- */
+.book{background:var(--bg);color:#fff;position:relative;overflow:hidden}
+.book::before{content:"";position:absolute;inset:auto -20% -60% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle, rgba(217,72,30,.45), transparent 65%)}
+.book .wrap{position:relative}
+.book h2{color:#fff}
+.book .section-head p{color:rgba(255,255,255,.75)}
+.book-grid{display:grid;gap:12px}
+.book-option{display:flex;align-items:center;gap:14px;padding:18px;border-radius:var(--radius);background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);text-decoration:none;color:#fff;transition:background .15s}
+.book-option:hover{background:rgba(255,255,255,.12)}
+.book-option.primary{background:var(--ember);border-color:var(--ember)}
+.book-option.primary:hover{background:var(--ember-dark)}
+.book-option .card-icon{background:rgba(217,72,30,.18);color:#ffb08f;margin:0}
+.book-option.primary .card-icon{background:rgba(255,255,255,.2);color:#fff}
+.book-option b{display:block;font-size:1.05rem}
+.book-option span{font-size:.88rem;color:rgba(255,255,255,.75)}
+.book-option.primary span{color:rgba(255,255,255,.9)}
+.book-option .arrow{margin-left:auto;opacity:.7}
+.book-tip{margin-top:20px;font-size:.88rem;color:rgba(255,255,255,.65)}
+
+/* ---------- Hours & Location ---------- */
+.info-grid{display:grid;gap:16px}
+.panel-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.panel-card h3{font-size:1.05rem;display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--surface-2);margin-bottom:14px}
+.hours-block{padding:14px 0;border-top:1px solid var(--line)}
+.hours-block:first-of-type{border-top:0;padding-top:0}
+.hours-block h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+.hours-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:4px 0}
+.hours-row .days{font-weight:600}
+.hours-row .time{font-variant-numeric:tabular-nums}
+.hours-row .lo{display:block;font-size:.8rem;color:var(--ink-soft);text-align:right}
+.week{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+.week th,.week td{padding:9px 6px;text-align:left;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.week th{font-weight:600;width:22%}
+.week tr.today{background:#fdeee8}
+.week tr.today th{color:var(--ember-dark)}
+.week caption{text-align:left;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);padding-bottom:4px}
+.address{font-size:1.1rem;font-weight:600;margin:0 0 4px}
+.address-sub{color:var(--ink-soft);font-size:.9rem;margin:0 0 16px}
+.map{border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:16/10;background:var(--surface-2);margin-bottom:16px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0}
+.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.btn-row .btn{width:100%;padding:0 12px}
+.btn-row .btn.full{grid-column:1/-1}
+.phone-big{font-family:"DM Serif Display",Georgia,serif;font-size:1.9rem;text-decoration:none;display:inline-block;margin-bottom:10px}
+.divider{border:0;border-top:1px solid var(--line);margin:22px 0}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--bg);color:rgba(255,255,255,.7);padding:40px 0;font-size:.88rem}
+.footer .wrap{display:grid;gap:14px}
+.footer a{color:#fff}
+.footer strong{color:#fff}
+.footer .brand-name{font-size:1.3rem;color:#fff}
+
+/* ---------- Mobile fixed CTA bar ---------- */
+.cta-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);transition:transform .25s}
+.cta-bar .btn{min-height:50px;width:100%;padding:0 10px}
+.cta-bar.hide{transform:translateY(110%)}
+
+/* ---------- Lightbox ---------- */
+.lightbox{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh}
+.lightbox::backdrop{background:rgba(0,0,0,.85)}
+.lightbox img{max-width:96vw;max-height:88vh;border-radius:10px}
+.lightbox button{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:1.4rem;cursor:pointer}
+
+/* =========================================================
+   COLOR ACCENTS — phone = green, Instagram = purple, Facebook = blue
+   ========================================================= */
+:root{
+  --green:#16a34a; --green-dark:#15803d; --green-soft:#e6f6eb;
+  --amber:#d97706; --amber-soft:#fff2d9;
+  --indigo:#4f46e5; --indigo-soft:#ecebff;
+  --ig:linear-gradient(135deg,#5b21b6 0%,#7c3aed 45%,#c026d3 100%);
+  --fb:#1877f2; --fb-dark:#0f5fd0;
+}
+/* Phone & Text */
+.btn-green{background:var(--green);color:#fff;box-shadow:0 8px 20px -10px rgba(22,163,74,.8)}
+.btn-green:hover{background:var(--green-dark)}
+.btn-green-soft{background:var(--green-soft);color:var(--green-dark);border-color:#bfe6cb}
+.btn-green-soft:hover{border-color:var(--green)}
+.btn-green-outline{background:#fff;color:var(--green-dark);border-color:var(--green)}
+.btn-green-outline:hover{background:var(--green-soft)}
+.panel-card h3.is-phone .icon{color:var(--green)}
+.panel-card h3.is-social .icon{color:#7c3aed}
+/* Social */
+.btn-ig{background:var(--ig);color:#fff;box-shadow:0 8px 20px -10px rgba(124,58,237,.8)}
+.btn-ig:hover{filter:brightness(1.08)}
+.btn-fb{background:var(--fb);color:#fff;box-shadow:0 8px 20px -10px rgba(24,119,242,.8)}
+.btn-fb:hover{background:var(--fb-dark)}
+.soc{display:grid;place-items:center;border-radius:50%;color:#fff;text-decoration:none;flex:none;transition:transform .15s}
+.soc:hover{transform:translateY(-1px)}
+.soc.instagram{background:var(--ig)}
+.soc.facebook{background:var(--fb)}
+.header-social{display:flex;gap:6px}
+.header-social .soc{width:34px;height:34px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.9)}
+.header-social .soc:hover{background:rgba(255,255,255,.16);color:#fff}
+.social-row .icon{width:1.2em;height:1.2em}
+/* Menu cards: rotating accent colours */
+.group{border-top:4px solid var(--ember)}
+.group:nth-child(4n+2){border-top-color:var(--amber)} .group:nth-child(4n+2) h4{color:var(--amber)}
+.group:nth-child(4n+3){border-top-color:var(--green)} .group:nth-child(4n+3) h4{color:var(--green-dark)}
+.group:nth-child(4n+4){border-top-color:var(--indigo)} .group:nth-child(4n+4) h4{color:var(--indigo)}
+.menu{background:linear-gradient(180deg,#f3ece3 0%,#f7eadf 100%)}
+/* Hours: lunch = amber, dinner = indigo */
+.hours-block:nth-of-type(1) h4{color:var(--amber)}
+.hours-block:nth-of-type(2) h4{color:var(--indigo)}
+#visit{background:radial-gradient(80% 60% at 100% 0%, rgba(227,167,75,.14), transparent 60%),
+  radial-gradient(70% 60% at 0% 100%, rgba(22,163,74,.08), transparent 60%), var(--surface)}
+.panel-card h3 .icon{color:var(--ember)}
+.status{background:var(--green-soft);color:var(--green-dark)}
+
+/* =========================================================
+   RESPONSIVE (mobile first → tablet → desktop)
+   ========================================================= */
+/* Phones: restaurant name on two lines so the social icons + language menu fit */
+@media (max-width:599px){
+  .brand-name{white-space:normal;max-width:6em;line-height:1.08;font-size:.95rem}
+  .brand-name small{display:none}
+}
+@media (max-width:420px){
+  .header .wrap{padding:0 14px;gap:8px}
+  .brand{gap:8px}
+  .brand-mark{width:34px;height:34px}
+  .brand-logo{height:26px}
+  .brand-badge{padding:3px 5px;border-radius:8px}
+  .brand-name{font-size:.9rem;white-space:normal;max-width:6em;line-height:1.08}
+  .brand-name small{display:none}
+  .header-actions{gap:8px}
+  .lang-switch button{padding:7px 8px}
+}
+@media (min-width:600px){
+  .header-social{display:flex;gap:8px}
+  .header-social .soc{width:36px;height:36px}
+  .lang-switch{display:flex}
+  .lang-select{display:none}
+  .drink-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-ctas{flex-direction:row}
+  .hero-ctas .btn{flex:1}
+  .groups{grid-template-columns:1fr 1fr}
+  .book-grid{grid-template-columns:repeat(3,1fr)}
+  .book-option{flex-direction:column;align-items:flex-start}
+  .book-option .arrow{display:none}
+  .tabs{margin:0 0 28px;padding:10px 0}
+  .tab{flex:0 0 auto}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .cta-bar{display:none}
+  .nav{display:flex}
+  .header .btn-sm{display:inline-flex}
+  .section{padding:104px 0}
+  .hero{align-items:center;min-height:min(100vh,820px)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .stat{padding:22px 24px;gap:14px}
+  .stat-icon{width:44px;height:44px}
+  .stat-value{font-size:1.6rem}
+  .highlights{padding-bottom:0}
+  .promo-grid{grid-template-columns:420px 1fr;gap:64px}
+  .panel-intro{grid-template-columns:1.2fr 1fr;align-items:end}
+  .groups{grid-template-columns:repeat(3,1fr)}
+  .groups.is-compact{grid-template-columns:repeat(2,1fr)}
+  .course{padding:32px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+  .course-prices li:first-child{border-top:0;padding-top:0}
+  .seg:not(.scroll){max-width:560px}
+  .drink-grid{grid-template-columns:repeat(4,1fr);gap:16px}
+  .social-row{max-width:none}
+  .feature{grid-template-columns:1.05fr 1fr}
+  .feature-media img{aspect-ratio:auto}
+  .feature-body{padding:36px;align-self:center}
+  .hero::after{background:linear-gradient(90deg, rgba(22,17,14,.88) 0%, rgba(22,17,14,.55) 50%, rgba(22,17,14,.25) 100%),
+    linear-gradient(180deg, transparent 65%, rgba(22,17,14,.9) 100%)}
+  .info-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .panel-card{padding:30px}
+  .footer .wrap{grid-template-columns:2fr 1fr 1fr;align-items:start}
+}
+/* 900–1039px: header is full with nav + Book Now — social icons stay in the hero */
+@media (min-width:900px) and (max-width:1039px){.header-social{display:none}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     LAYOUT SHELL — all text is rendered from RESTAURANT_DATA (see <script> below).
+     data-t="key"   → UI label from RESTAURANT_DATA.ui
+     data-bind="x"  → restaurant data
+     You normally never need to edit this HTML.
+     ========================================================= -->
+<header class="header" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Home">
+      <span id="brandMark"></span>
+      <span class="brand-name" data-bind="brandName"></span>
+    </a>
+    <div class="header-actions">
+      <nav class="nav" aria-label="Main">
+        <a href="#menu" data-t="navMenu"></a>
+        <a href="#book" data-t="navBooking"></a>
+        <a href="#visit" data-t="navVisit"></a>
+      </nav>
+      <div class="header-social" id="headerSocial"></div>
+      <div class="lang-switch" role="group" aria-label="Language" id="langSwitch"></div>
+      <select class="lang-select" id="langSelect" aria-label="Language"></select>
+      <a class="btn btn-primary btn-sm" data-link="book" data-t="bookNow"></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" id="heroMedia"></div>
+    <div class="wrap">
+      <div class="hero-tags" id="heroTags"></div>
+      <h1 id="hero-title"></h1>
+      <p class="hero-lead" data-bind="heroLead"></p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" data-link="book"><span data-icon="calendar"></span><span data-t="bookNow"></span></a>
+        <a class="btn btn-ghost" href="#menu"><span data-icon="menu"></span><span data-t="viewMenu"></span></a>
+      </div>
+      <div class="hero-meta">
+        <span><i class="open-dot" id="heroDot"></i><span id="heroStatus"></span></span>
+        <span><span data-icon="pin"></span><span data-bind="areaShort"></span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. HIGHLIGHTS -->
+  <section class="highlights" aria-label="Highlights">
+    <div class="wrap"><div class="stats" id="cards"></div></div>
+  </section>
+
+  <!-- PROMO POSTER (removed automatically if RESTAURANT_DATA.promo.image is "") -->
+  <section class="section promo" id="promo" aria-labelledby="promo-title">
+    <div class="wrap promo-grid">
+      <button type="button" class="promo-poster" id="promoPoster"></button>
+      <div>
+        <span class="eyebrow" data-bind="promoEyebrow"></span>
+        <h2 id="promo-title" data-bind="promoTitle"></h2>
+        <p class="promo-text" data-bind="promoText"></p>
+        <ul class="promo-points" id="promoPoints"></ul>
+        <div class="promo-actions">
+          <a class="btn btn-primary" data-link="book"><span data-icon="calendar"></span><span data-t="bookNow"></span></a>
+          <a class="btn btn-ghost" href="#menu"><span data-icon="menu"></span><span data-t="seeIncluded"></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MENU -->
+  <section class="section menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-t="menuEyebrow"></span>
+        <h2 id="menu-title" data-t="menuTitle"></h2>
+        <p data-bind="menuIntro"></p>
+      </div>
+      <div class="ways" id="ways"></div>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div id="panels"></div>
+      <p class="menu-note" data-bind="menuNote"></p>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section book" id="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-t="bookEyebrow"></span>
+        <h2 id="book-title" data-t="bookTitle"></h2>
+        <p data-bind="bookIntro"></p>
+      </div>
+      <div class="book-grid" id="bookGrid"></div>
+      <p class="book-tip" data-bind="bookTip"></p>
+    </div>
+  </section>
+
+  <!-- 4. HOURS & LOCATION -->
+  <section class="section" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" data-t="visitEyebrow"></span>
+        <h2 id="visit-title" data-t="visitTitle"></h2>
+      </div>
+      <div class="info-grid">
+        <div class="panel-card">
+          <h3><span data-icon="clock"></span><span data-t="tradingHours"></span></h3>
+          <div class="status"><i class="open-dot" id="statusDot"></i><span id="statusText"></span></div>
+          <div id="hoursList"></div>
+          <table class="week" id="weekTable"><caption data-t="weekCaption"></caption><tbody></tbody></table>
+        </div>
+        <div class="panel-card">
+          <h3><span data-icon="pin"></span><span data-t="findUs"></span></h3>
+          <p class="address" data-bind="address1"></p>
+          <p class="address-sub" data-bind="address2"></p>
+          <div class="map" id="map"></div>
+          <div class="btn-row">
+            <a class="btn btn-primary full" data-link="maps" target="_blank" rel="noopener"><span data-icon="nav"></span><span data-t="openMaps"></span></a>
+          </div>
+          <hr class="divider">
+          <h3 class="is-social"><span data-icon="instagram"></span><span data-t="followUs"></span></h3>
+          <div class="social-row" id="socialRow"></div>
+          <hr class="divider">
+          <h3 class="is-phone"><span data-icon="phone"></span><span data-t="phoneText"></span></h3>
+          <a class="phone-big" data-link="tel" data-bind="phoneDisplay"></a>
+          <div class="btn-row">
+            <a class="btn btn-green-outline" data-link="tel"><span data-icon="phone"></span><span data-t="call"></span></a>
+            <a class="btn btn-green-outline" data-link="sms"><span data-icon="chat"></span><span data-t="text"></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="brand-name" data-bind="name"></div>
+      <p data-bind="concept"></p>
+    </div>
+    <div><strong data-t="address"></strong><br><span data-bind="addressFull"></span></div>
+    <div><strong data-t="phoneText"></strong><br><a data-link="tel" data-bind="phoneDisplay"></a>
+      <div class="footer-social" id="footerSocial"></div></div>
+    <div style="grid-column:1/-1;opacity:.6">© <span id="year"></span> <span data-bind="name"></span></div>
+  </div>
+</footer>
+
+<!-- 5. MOBILE FIXED CTA BAR (hidden ≥900px via CSS) -->
+<div class="cta-bar" id="ctaBar">
+  <a class="btn btn-green-outline" data-link="tel"><span data-icon="phone"></span><span data-t="callText"></span></a>
+  <a class="btn btn-primary" data-link="book"><span data-icon="calendar"></span><span data-t="bookNow"></span></a>
+</div>
+
+<dialog class="lightbox" id="lightbox"><button type="button" data-t-label="close">×</button><img alt=""></dialog>
+
+<script>
+/* ╔══════════════════════════════════════════════════════════════════╗
+   ║  RESTAURANT_DATA — EDIT THIS BLOCK ONLY                          ║
+   ║  All text, prices, hours, contacts, menu items and image paths   ║
+   ║  on the page come from here.                                     ║
+   ║                                                                  ║
+   ║  LANGUAGES: any text can be a plain string (same in every        ║
+   ║  language) or { en: "...", ja: "...", zh: "..." }.               ║
+   ║  A missing ja/zh falls back to en.                               ║
+   ║                                                                  ║
+   ║  IMAGES: put files in the "img/" folder next to index.html and   ║
+   ║  write the path, e.g. image: "img/wagyu.jpg" (an https:// URL    ║
+   ║  also works). Leave "" to show the styled placeholder instead.   ║
+   ╚══════════════════════════════════════════════════════════════════╝ */
+const RESTAURANT_DATA = {
+  name: "Japanese BBQ Matsusaka Backstreet",
+  shortName: "Matsusaka Backstreet",   // header on small screens
+  logo: "img/logo-black.png",          // ← header logo (shown on a cream tile). "" = default flame icon
+  // (browser-tab icon: img/favicon.png and img/apple-touch-icon.png, linked in <head>)
+  tagline: { en: "Japanese BBQ", ja: "焼肉食べ放題", zh: "日式烤肉" },
+  concept: {
+    en: "All-you-can-eat Japanese BBQ in the heart of Haymarket's Chinatown, Sydney.",
+    ja: "シドニー・ヘイマーケットのチャイナタウン中心にある、焼肉食べ放題のお店です。",
+    zh: "位于悉尼 Haymarket 唐人街中心的日式烤肉放题餐厅。",
+  },
+  metaTitle: {
+    en: "Japanese BBQ Matsusaka Backstreet | All-You-Can-Eat Yakiniku in Haymarket, Sydney",
+    ja: "焼肉食べ放題 Matsusaka Backstreet | シドニー・ヘイマーケット",
+    zh: "Matsusaka Backstreet 日式烤肉放题 | 悉尼 Haymarket 唐人街",
+  },
+
+  // Supported languages (order = order in the switcher). Default: browser language, else "en".
+  languages: [
+    { code: "en", label: "EN",     htmlLang: "en" },
+    { code: "ja", label: "日本語", htmlLang: "ja" },
+    { code: "zh", label: "中文",   htmlLang: "zh-Hans" },   // Simplified Chinese
+  ],
+
+  hero: {
+    // Wrap words in *asterisks* to highlight them in gold. Use | for a line break.
+    title: {
+      en: "All-you-can-eat *Japanese BBQ* in Chinatown",
+      ja: "チャイナタウンで、|*焼肉食べ放題*。",
+      zh: "唐人街的|*日式烤肉*放题",
+    },
+    lead: {
+      en: "50+ cuts and dishes, grilled at your table. Halal certified meat, 90 minutes of yakiniku — right on Hay St, Haymarket.",
+      ja: "50種類以上のメニューを、テーブルで焼きたてで。ハラル認証の肉を使用した90分制の食べ放題。ヘイマーケットのHay St沿いです。",
+      zh: "50多种菜品，餐桌现烤。使用清真认证肉类，90分钟尽情畅吃。就在 Haymarket 的 Hay St。",
+    },
+    tags: [
+      { text: { en: "Haymarket · Chinatown", ja: "ヘイマーケット・チャイナタウン", zh: "Haymarket · 唐人街" } },
+      { text: { en: "50+ items", ja: "50種類以上", zh: "50多种菜品" } },
+      { text: { en: "Halal certified", ja: "ハラル認証", zh: "清真认证" }, halal: true },
+      { text: { en: "À la carte available", ja: "単品注文OK", zh: "可单点" }, icon: "plate", accent: true },
+    ],
+    // Background: looping video (muted, autoplay). MP4 is ~7× lighter than the same clip as GIF.
+    video: "img/hero.mp4",        // ← "" = no video
+    image: "img/hero-poster.jpg", // ← still image shown while the video loads, and instead of it
+                                  //   when the visitor prefers reduced motion / data saver
+  },
+
+  // Info bar under the hero (icon: flame | sun | moon | timer | halal | menu)
+  highlights: [
+    { icon: "sun",   label: { en: "Lunch", ja: "ランチ", zh: "午餐" },  value: "$39.8", suffix: "~" },
+    { icon: "moon",  label: { en: "Dinner", ja: "ディナー", zh: "晚餐" }, value: "$49.8", suffix: "~" },
+    { icon: "timer", label: { en: "All-you-can-eat", ja: "食べ放題", zh: "放题时长" }, value: { en: "90 min", ja: "90分", zh: "90分钟" } },
+    { icon: "halal", label: { en: "Certified", ja: "認証", zh: "认证" }, value: { en: "Halal", ja: "ハラル", zh: "清真" }, halal: true },
+  ],
+
+  // Promotion poster section (set image: "" to hide the whole section)
+  promo: {
+    image: "img/MatsuzakaBackStreet_AllYouCanEat.jpg",   // ← poster image (portrait works best)
+    alt: "All You Can Eat Japanese Yakiniku poster with lunch and dinner prices",
+    eyebrow: { en: "All You Can Eat · 肉祭り", ja: "食べ放題 · 肉祭り", zh: "烤肉放题 · 肉祭" },
+    title: {
+      en: "Want to eat more, and more, and more?",
+      ja: "もっと、もっと、食べたい人へ。",
+      zh: "想吃更多、更多、更多？",
+    },
+    text: {
+      en: "Grill as much as you like for 90 minutes — premium beef, pork and chicken, plus sides, rice, noodles and dessert. Tap the poster for full pricing, including kids' rates.",
+      ja: "90分間、牛・豚・鶏の焼肉に、サイドメニュー、ご飯・麺、デザートまで食べ放題。お子様料金を含む料金の詳細は、ポスターをタップしてご覧ください。",
+      zh: "90分钟内牛肉、猪肉、鸡肉，以及小吃、米饭面类和甜品任您畅吃。点击海报查看完整价格（含儿童价）。",
+    },
+    points: [
+      { en: "Go Premium: wagyu, sashimi & seafood — $89.8", ja: "和牛・刺身・海鮮付きのプレミアムコースは$89.8", zh: "升级高级套餐：和牛、刺身、海鲜 $89.8" },
+      { en: "Kids' pricing for ages 5–10 · under 5s just $5", ja: "5〜10歳はお子様料金・4歳以下は$5", zh: "5–10岁儿童优惠价 · 4岁及以下仅需$5" },
+      { en: "Halal certified meat", ja: "ハラル認証の肉を使用", zh: "使用清真认证肉类" },
+    ],
+  },
+
+  booking: {
+    // ← every "Book Now" button opens this URL (in a new tab)
+    url: "https://booking.washokulovers.com/client/matsusaka/?ref=homepage",
+    intro: {
+      en: "Book online in a few taps — choose your date, time and party size. Lunch and dinner sittings run for 90 minutes.",
+      ja: "日時と人数を選ぶだけで、オンラインですぐにご予約いただけます。ランチ・ディナーともに90分制です。",
+      zh: "在线选择日期、时间和人数，即可轻松预订。午餐和晚餐均为90分钟。",
+    },
+    tip: {
+      en: "Tip: Friday & Saturday dinners fill up fast — book ahead to secure your table.",
+      ja: "金・土のディナーは大変混み合います。お早めのご予約をおすすめします。",
+      zh: "提示：周五、周六晚餐时段非常繁忙，建议提前预订。",
+    },
+  },
+
+  contact: {
+    phoneDisplay: "0420 628 977",
+    phoneIntl: "+61420628977",   // used for tel: and sms: links
+    smsBody: "Hi! I'd like to book a table for __ people on __ at __.",
+  },
+
+  address: {
+    line1: "Level 1, 90 Hay St",
+    line2: "Haymarket NSW 2000",
+    areaShort: "Level 1, 90 Hay St, Haymarket",
+    note: {
+      en: "Sydney's Chinatown · a short walk from Paddy's Markets",
+      ja: "シドニー・チャイナタウン｜パディーズ・マーケットから徒歩すぐ",
+      zh: "悉尼唐人街 · 步行即可到达 Paddy's Markets",
+    },
+    mapsQuery: "Japanese BBQ Matsusaka Backstreet, Level 1, 90 Hay St, Haymarket NSW 2000",
+    showMapEmbed: true,   // set false to hide the embedded map
+  },
+
+  // Trading hours. days: 0=Sun 1=Mon … 6=Sat. Times are 24h "HH:MM" (Sydney time).
+  hours: [
+    { service: { en: "Lunch", ja: "ランチ", zh: "午餐" },  daysLabel: { en: "Monday – Sunday", ja: "月〜日", zh: "周一至周日" },
+      days: [0,1,2,3,4,5,6], open: "12:00", close: "15:15", lastOrder: "14:45" },
+    { service: { en: "Dinner", ja: "ディナー", zh: "晚餐" }, daysLabel: { en: "Mon – Thu & Sun", ja: "月〜木・日", zh: "周一至周四、周日" },
+      days: [0,1,2,3,4], open: "17:00", close: "21:30", lastOrder: "21:00" },
+    { service: { en: "Dinner", ja: "ディナー", zh: "晚餐" }, daysLabel: { en: "Friday & Saturday", ja: "金・土", zh: "周五、周六" },
+      days: [5,6], open: "17:00", close: "22:00", lastOrder: "21:30" },
+  ],
+  timeZone: "Australia/Sydney",
+
+  menuIntro: {
+    en: "Go all-you-can-eat, or just order what you like à la carte — no buffet needed.",
+    ja: "食べ放題はもちろん、食べ放題なしの単品注文もOK。お好きなスタイルでどうぞ。",
+    zh: "可选择放题套餐，也可以不点放题、按需单点。",
+  },
+  // Two ways to eat — cards above the menu tabs (tab = id of the menu tab to open)
+  menuWays: [
+    { tab: "buffet", icon: "flame",
+      title: { en: "All-you-can-eat", ja: "食べ放題", zh: "放题套餐" },
+      sub:   { en: "2 courses · 90 min · from $39.8", ja: "2コース・90分・$39.8〜", zh: "2种套餐 · 90分钟 · $39.8起" } },
+    { tab: "alacarte", icon: "plate",
+      title: { en: "À la carte", ja: "単品注文", zh: "单点" },
+      sub:   { en: "Order individually · udon from $8.8", ja: "1品から注文OK・うどん$8.8〜", zh: "一份起点 · 乌冬$8.8起" } },
+  ],
+  menuNote: {
+    en: "Menu items and prices are subject to change. Please ask staff about allergens.",
+    ja: "メニュー・価格は変更になる場合があります。アレルギーについてはスタッフにお尋ねください。",
+    zh: "菜单及价格可能有所变动。如有过敏原问题，请咨询店员。",
+  },
+
+  /* MENU — one object per tab. Building blocks a tab can use (all optional):
+     - feature:  highlighted block with photo + price list (e.g. Build Your Own Udon)
+     - courses:  course switcher (buttons). Only the selected course's card + menu is shown.
+                 Each course: { id, name, badge, summary, prices, tags, menu }
+     - groups + layout: "cards"  → photo cards with a category switcher (e.g. Drinks)
+     - A "menu" (course menu, or the tab itself) can have:
+         menuImage:   photo/scan of the printed menu (tap to enlarge)
+         detailLangs: languages that show the item list INSTEAD of menuImage, e.g. ["ja","zh"].
+                      Other languages see the image only. Omit to show the list everywhere.
+         compact:     true = 2-column name list (in ja/zh the English name is shown underneath)
+         groups:      [{ title, note, items }]
+     - Items: { en, ja, zh } (+ price, image for drinks). Full items: { name, desc, price, tags, image }.
+     - Drink prices: "$9.90" or { glass: "$9.10", jug: "$34.80" } (keys: glass, jug, bottle, small, large)
+     NOTE: the A La Carte groups below the udon are SAMPLE PLACEHOLDERS — replace with the real menu. */
+  menu: [
+    {
+      id: "buffet", icon: "flame",
+      label: { en: "Buffet", ja: "食べ放題", zh: "放题" },
+      title: { en: "All-You-Can-Eat Buffet", ja: "焼肉食べ放題", zh: "烤肉放题" },
+      description: {
+        en: "Two all-you-can-eat courses, 90 minutes each. Pick a course to see its prices and menu.",
+        ja: "90分制の食べ放題は2コース。コースを選ぶと料金とメニューが表示されます。",
+        zh: "两种90分钟放题套餐，选择套餐即可查看价格和菜单。",
+      },
+      courses: [
+        {
+          id: "standard",
+          name: { en: "Standard", ja: "スタンダード", zh: "标准套餐" },
+          eyebrow: { en: "Course 1", ja: "Course 1", zh: "套餐 1" },
+          badge: { en: "60 kinds", ja: "60種類", zh: "60种" },
+          summary: {
+            en: "Beef, pork & chicken BBQ, side dishes, salads, rice, noodles and dessert.",
+            ja: "牛・豚・鶏の焼肉に、サイドメニュー、サラダ、ご飯・麺、デザート。",
+            zh: "牛肉、猪肉、鸡肉烤肉，配小吃、沙拉、米饭面类和甜品。",
+          },
+          // Prices from img/MatsuzakaBackStreet_AllYouCanEat.jpg
+          prices: [
+            { label: { en: "Lunch · Mon–Fri", ja: "ランチ（月〜金）", zh: "午餐（周一至周五）" }, value: "$39.8", kids: "$19.9", under5: "$5" },
+            { label: { en: "Lunch · Sat & Sun", ja: "ランチ（土・日）", zh: "午餐（周六、周日）" }, value: "$49.8", kids: "$24.9", under5: "$5" },
+            { label: { en: "Dinner · Mon–Thu", ja: "ディナー（月〜木）", zh: "晚餐（周一至周四）" }, value: "$49.8", kids: "$29.9", under5: "$5" },
+            { label: { en: "Dinner · Fri–Sun", ja: "ディナー（金〜日）", zh: "晚餐（周五至周日）" }, value: "$59.8", kids: "$34.9", under5: "$5" },
+          ],
+          menu: {
+            title: { en: "Standard course menu", ja: "スタンダードコースのメニュー", zh: "标准套餐菜单" },
+            menuImage: "img/Standard Menu.jpg",   // ← printed menu (English visitors see this)
+            detailLangs: ["ja", "zh"],            // ja / zh visitors see the translated list instead
+            compact: true,
+            // Items transcribed from img/Standard Menu.jpg
+            groups: [
+              { title: { en: "BBQ Beef", ja: "焼肉（牛）", zh: "烤牛肉" }, items: [
+                { en: "Beef Karubi", ja: "牛カルビ", zh: "牛五花" },
+                { en: "Beef Chuck Cube Roll", ja: "牛肩ロース", zh: "牛肩眼肉" },
+                { en: "Wagyu Chuck Tender", ja: "和牛チャックテンダー（肩肉）", zh: "和牛嫩肩肉" },
+                { en: "Beef Finger", ja: "牛中落ちカルビ", zh: "牛肋条" },
+                { en: "Beef Intercostal", ja: "牛インターコスタル（肋間肉）", zh: "牛肋间肉" },
+              ]},
+              { title: { en: "BBQ Pork & Chicken", ja: "焼肉（豚・鶏）", zh: "烤猪肉·鸡肉" }, items: [
+                { en: "Pork Sausage", ja: "ポークウインナー", zh: "猪肉香肠" },
+                { en: "Pork Belly", ja: "豚バラ", zh: "五花肉" },
+                { en: "Pork Neck", ja: "豚トロ", zh: "猪颈肉" },
+                { en: "Chicken Thigh", ja: "鶏もも", zh: "鸡腿肉" },
+                { en: "Chicken Breast", ja: "鶏むね", zh: "鸡胸肉" },
+              ]},
+              { title: { en: "Side Dishes", ja: "サイドメニュー", zh: "小吃" }, items: [
+                { en: "Chicken Wing Tebasaki", ja: "手羽先", zh: "日式炸鸡翅" },
+                { en: "Garlic Chicken Wing", ja: "ガーリック手羽", zh: "蒜香鸡翅" },
+                { en: "Takoyaki", ja: "たこ焼き", zh: "章鱼小丸子" },
+                { en: "Spicy Takoyaki", ja: "辛口たこ焼き", zh: "香辣章鱼小丸子" },
+                { en: "Edamame", ja: "枝豆", zh: "毛豆" },
+                { en: "Spicy Edamame", ja: "ピリ辛枝豆", zh: "香辣毛豆" },
+                { en: "Agedashi Tofu", ja: "揚げ出し豆腐", zh: "日式炸豆腐" },
+                { en: "Agedashi Eggplant", ja: "揚げ出しナス", zh: "日式炸茄子" },
+                { en: "Vege Croquette", ja: "野菜コロッケ", zh: "蔬菜可乐饼" },
+                { en: "Fried Gyoza", ja: "焼き餃子", zh: "煎饺" },
+              ]},
+              { title: { en: "Fries, Namul & Kimchi", ja: "ポテト・ナムル・キムチ", zh: "薯条·拌菜·泡菜" }, items: [
+                { en: "Potato Fries", ja: "フライドポテト", zh: "炸薯条" },
+                { en: "Beef Fries", ja: "ビーフフライ", zh: "牛肉薯条" },
+                { en: "Aonori Fries", ja: "青のりポテト", zh: "海苔薯条" },
+                { en: "Lemon Pepper Fries", ja: "レモンペッパーポテト", zh: "柠檬胡椒薯条" },
+                { en: "Wafu Fries", ja: "和風ポテト", zh: "和风薯条" },
+                { en: "Shiitake Namul", ja: "しいたけナムル", zh: "凉拌香菇" },
+                { en: "Bean Sprouts Namul", ja: "もやしナムル", zh: "凉拌豆芽" },
+                { en: "Kimchi", ja: "キムチ", zh: "泡菜" },
+                { en: "Cucumber Kimchi", ja: "きゅうりキムチ", zh: "黄瓜泡菜" },
+                { en: "Salted Cabbage", ja: "塩キャベツ", zh: "盐渍卷心菜" },
+              ]},
+              { title: { en: "Vegetables & Salads", ja: "野菜・サラダ", zh: "蔬菜·沙拉" }, items: [
+                { en: "Zucchini", ja: "ズッキーニ", zh: "西葫芦" },
+                { en: "Onion", ja: "玉ねぎ", zh: "洋葱" },
+                { en: "Cabbage", ja: "キャベツ", zh: "卷心菜" },
+                { en: "Eggplant", ja: "ナス", zh: "茄子" },
+                { en: "Seaweed Salad", ja: "海藻サラダ", zh: "海藻沙拉" },
+                { en: "Tofu Salad", ja: "豆腐サラダ", zh: "豆腐沙拉" },
+                { en: "Crab Fishcake Salad", ja: "カニカマサラダ", zh: "蟹柳沙拉" },
+                { en: "Foil Butter Corn", ja: "ホイルバターコーン", zh: "锡纸黄油玉米" },
+                { en: "Foil Sesame Garlic", ja: "ホイルごまにんにく", zh: "锡纸芝麻蒜" },
+                { en: "Foil Cheese", ja: "ホイルチーズ", zh: "锡纸芝士" },
+              ]},
+              { title: { en: "Rice & Noodles", ja: "ご飯・麺類", zh: "米饭·面类" }, items: [
+                { en: "Rice", ja: "ライス", zh: "白饭" },
+                { en: "Fried Rice", ja: "チャーハン", zh: "炒饭" },
+                { en: "Truffle Onsen Egg Rice", ja: "トリュフ温玉ごはん", zh: "松露温泉蛋饭" },
+                { en: "Beef Tendon Rice", ja: "牛すじごはん", zh: "牛筋饭" },
+                { en: "Inari Sushi", ja: "いなり寿司", zh: "稻荷寿司" },
+                { en: "Inari Seaweed", ja: "海藻いなり", zh: "海藻稻荷寿司" },
+                { en: "Inari Corn", ja: "コーンいなり", zh: "玉米稻荷寿司" },
+                { en: "Udon", ja: "うどん", zh: "乌冬面" },
+                { en: "Kitsune Udon", ja: "きつねうどん", zh: "豆皮乌冬面" },
+                { en: "Hot Soba", ja: "温そば", zh: "热荞麦面" },
+                { en: "Miso Soup", ja: "味噌汁", zh: "味噌汤" },
+                { en: "Wakame Soup", ja: "わかめスープ", zh: "裙带菜汤" },
+              ]},
+              { title: { en: "Ice Cream & Dessert", ja: "アイス・デザート", zh: "冰淇淋·甜品" },
+                note: { en: "Up to 2 desserts per person", ja: "デザートはお一人様2品まで", zh: "甜品每人限2份" }, items: [
+                { en: "Matcha", ja: "抹茶アイス", zh: "抹茶冰淇淋" },
+                { en: "Black Sesame", ja: "黒ごまアイス", zh: "黑芝麻冰淇淋" },
+                { en: "Vanilla", ja: "バニラアイス", zh: "香草冰淇淋" },
+                { en: "Pudding", ja: "プリン", zh: "布丁" },
+                { en: "Yuzu Sorbet", ja: "柚子シャーベット", zh: "柚子雪葩" },
+              ]},
+            ],
+          },
+        },
+        {
+          id: "premium", featured: true,
+          name: { en: "Premium", ja: "プレミアム", zh: "高级套餐" },
+          eyebrow: { en: "Course 2 · Wagyu & Seafood", ja: "Course 2 · 和牛＆海鮮", zh: "套餐 2 · 和牛与海鲜" },
+          badge: { en: "85 kinds", ja: "85種類", zh: "85种" },
+          summary: {
+            en: "Everything in Standard, plus wagyu cuts, sashimi, BBQ prawn & foil grills, and premium sides and rice.",
+            ja: "スタンダードの全メニューに、和牛・刺身・海老焼きやホイル焼き、限定のサイド・ご飯ものをプラス。",
+            zh: "包含标准套餐全部菜品，另加和牛、刺身、烤虾与锡纸烧，以及精选小吃和饭类。",
+          },
+          // Price from img/Premium Menu.jpg
+          prices: [
+            { label: { en: "Per person · 90 min", ja: "お一人様 · 90分", zh: "每位 · 90分钟" }, value: "$89.8" },
+          ],
+          tags: [
+            { en: "Wagyu & Ox Tongue", ja: "和牛・牛タン", zh: "和牛·牛舌" },
+            { en: "Sashimi", ja: "刺身", zh: "刺身" },
+            { en: "BBQ Prawn & Foil Grill", ja: "海老焼き・ホイル焼き", zh: "烤虾·锡纸烧" },
+            { en: "Eel Rice & Kaisendon", ja: "うなぎご飯・海鮮丼", zh: "鳗鱼饭·海鲜盖饭" },
+          ],
+          menu: {
+            title: { en: "Premium course menu", ja: "プレミアムコースのメニュー", zh: "高级套餐菜单" },
+            note: {
+              en: "Includes the full Standard menu, plus:",
+              ja: "スタンダードの全メニューに加えて、以下もお楽しみいただけます。",
+              zh: "包含标准套餐全部菜品，另加：",
+            },
+            menuImage: "img/Premium Menu.jpg",    // ← printed menu (English visitors see this)
+            detailLangs: ["ja", "zh"],
+            compact: true,
+            // Items transcribed from img/Premium Menu.jpg
+            groups: [
+              { title: { en: "Wagyu", ja: "和牛", zh: "和牛" }, items: [
+                { en: "Wagyu Rib", ja: "和牛リブロース", zh: "和牛肋肉" },
+                { en: "Wagyu Rib Eye Cap", ja: "和牛リブキャップ", zh: "和牛肋眼盖" },
+                { en: "Wagyu Tri Tip", ja: "和牛トモサンカク", zh: "和牛三角肉" },
+                { en: "Wagyu Skirt", ja: "和牛ハラミ", zh: "和牛横膈膜" },
+                { en: "Ox Tongue", ja: "牛タン", zh: "牛舌" },
+              ]},
+              { title: { en: "Sashimi", ja: "刺身", zh: "刺身" }, items: [
+                { en: "Salmon Sashimi", ja: "サーモン刺身", zh: "三文鱼刺身" },
+                { en: "King Fish Sashimi", ja: "ヒラマサ刺身", zh: "油甘鱼刺身" },
+                { en: "Scallop Sashimi", ja: "ホタテ刺身", zh: "扇贝刺身" },
+                { en: "Tuna Sashimi", ja: "マグロ刺身", zh: "金枪鱼刺身" },
+                { en: "Shimesaba", ja: "しめ鯖", zh: "醋腌鲭鱼" },
+              ]},
+              { title: { en: "Yuzu Sashimi & More", ja: "柚子刺身ほか", zh: "柚子刺身等" }, items: [
+                { en: "Yuzu Salmon", ja: "柚子サーモン", zh: "柚子三文鱼" },
+                { en: "Yuzu King Fish", ja: "柚子ヒラマサ", zh: "柚子油甘鱼" },
+                { en: "Yuzu Scallop", ja: "柚子ホタテ", zh: "柚子扇贝" },
+                { en: "Tuna with J Dressing", ja: "マグロの和風ドレッシング", zh: "日式酱汁金枪鱼" },
+                { en: "BBQ Prawn", ja: "海老焼き", zh: "烤虾" },
+              ]},
+              { title: { en: "Side Dishes", ja: "サイドメニュー", zh: "小吃" }, items: [
+                { en: "Crumbed Oyster", ja: "カキフライ", zh: "炸生蚝" },
+                { en: "Takokara", ja: "タコの唐揚げ", zh: "炸章鱼" },
+                { en: "Ikageso", ja: "ゲソ揚げ", zh: "炸鱿鱼须" },
+                { en: "Squid Ajillo", ja: "イカのアヒージョ", zh: "蒜香橄榄油鱿鱼" },
+                { en: "Dashi Takoyaki", ja: "出汁たこ焼き", zh: "高汤章鱼小丸子" },
+                { en: "Mentaiko Takoyaki", ja: "明太子たこ焼き", zh: "明太子章鱼小丸子" },
+              ]},
+              { title: { en: "Rice & Foil", ja: "ご飯もの・ホイル焼き", zh: "饭类·锡纸烧" }, items: [
+                { en: "Dashi Eel Rice", ja: "出汁うなぎご飯", zh: "高汤鳗鱼饭" },
+                { en: "Mentaiko Rice", ja: "明太子ごはん", zh: "明太子饭" },
+                { en: "Takowasa", ja: "たこわさ", zh: "芥末章鱼" },
+                { en: "Mini Kaisendon", ja: "ミニ海鮮丼", zh: "迷你海鲜盖饭" },
+                { en: "Foil Salmon (soy butter / sesame salt)", ja: "サーモンのホイル焼き（醤油バター／ごま塩）", zh: "锡纸三文鱼（酱油黄油／芝麻盐）" },
+                { en: "Foil King Fish (soy butter / sesame salt)", ja: "ヒラマサのホイル焼き（醤油バター／ごま塩）", zh: "锡纸油甘鱼（酱油黄油／芝麻盐）" },
+                { en: "Foil Scallop (soy butter / sesame salt)", ja: "ホタテのホイル焼き（醤油バター／ごま塩）", zh: "锡纸扇贝（酱油黄油／芝麻盐）" },
+              ]},
+            ],
+          },
+        },
+      ],
+    },
+    {
+      id: "alacarte", icon: "plate",
+      label: { en: "A La Carte", ja: "単品", zh: "单点" },
+      title: { en: "A La Carte", ja: "単品メニュー", zh: "单点菜单" },
+      description: {
+        en: "Order individually — no buffet needed. (Items below the udon are samples — replace with the current menu.)",
+        ja: "食べ放題なしで、単品でご注文いただけます。（うどん以外はサンプル品目 — 実際のメニューに差し替えてください）",
+        zh: "无需放题，可单独点餐。（乌冬以外为示例菜品 — 请替换为实际菜单）",
+      },
+      // Featured block — from the "Build Your Own Udon" sign at the entrance
+      feature: {
+        image: "img/Udon.jpg",   // ← photo for this block
+        badge: { en: "Lunch only", ja: "ランチ限定", zh: "午餐限定" },
+        title: { en: "Build Your Own Udon", ja: "自分好みのうどん", zh: "自选乌冬面" },
+        text: {
+          en: "A quick, satisfying lunch — start from a classic bowl and make it your own.",
+          ja: "ランチにぴったりの一杯。定番のうどんから、お好みで選べます。",
+          zh: "快捷美味的午餐 — 从经典乌冬开始，按您的喜好搭配。",
+        },
+        items: [
+          { name: { en: "Plain Udon", ja: "かけうどん", zh: "清汤乌冬" }, price: "$8.8" },
+          { name: { en: "Prawn Udon", ja: "海老天うどん", zh: "炸虾乌冬" }, price: "$11.8" },
+          { name: { en: "Curry Udon", ja: "カレーうどん", zh: "咖喱乌冬" }, price: "$13.8" },
+        ],
+      },
+      groups: [
+        { title: { en: "Premium Cuts", ja: "厳選部位", zh: "精选部位" }, items: [
+          { name: { en: "Wagyu sirloin", ja: "和牛サーロイン", zh: "和牛西冷" },
+            desc: { en: "Marbled, served with wasabi & salt", ja: "霜降り。わさびと塩で", zh: "雪花纹理，配芥末和盐" },
+            price: "", tags: [{ en: "Popular", ja: "人気", zh: "人气" }], image: "" },
+          { name: { en: "Thick-cut beef tongue", ja: "厚切り牛タン", zh: "厚切牛舌" }, price: "", image: "" },
+        ]},
+        { title: { en: "Small Plates", ja: "一品料理", zh: "小菜" }, items: [
+          { name: { en: "Edamame", ja: "枝豆", zh: "毛豆" }, price: "", image: "" },
+          { name: { en: "Karaage", ja: "唐揚げ", zh: "日式炸鸡" },
+            desc: { en: "Japanese fried chicken", ja: "鶏の唐揚げ", zh: "日式炸鸡块" }, price: "", image: "" },
+        ]},
+      ],
+    },
+    {
+      id: "drinks", icon: "glass", layout: "cards",
+      label: { en: "Drinks", ja: "ドリンク", zh: "饮品" },
+      title: { en: "Drinks", ja: "ドリンク", zh: "饮品" },
+      description: {
+        en: "Japanese beer, sake, highballs, cocktails and colourful mocktails. Choose a category.",
+        ja: "日本のビールや日本酒、ハイボール、カクテル、カラフルなモクテルまで。カテゴリを選んでください。",
+        zh: "日本啤酒、清酒、嗨棒、鸡尾酒和缤纷无酒精饮品，请选择分类。",
+      },
+      // Photos in img/drinks/ (cropped from "DRINK MENU AND PRICE.pdf")
+      groups: [
+        { id: "beer", title: { en: "Beer", ja: "ビール", zh: "啤酒" }, items: [
+          { en: "Premium Yebisu Beer", ja: "ヱビスビール", zh: "惠比寿啤酒", price: "$9.90", image: "img/drinks/yebisu.jpg" },
+          { en: "Yoyogi Beer · Pale Ale", ja: "代々木ビール ペールエール", zh: "代代木啤酒 淡色艾尔", price: "$9.90", image: "img/drinks/yoyogi-pale-ale.jpg" },
+          { en: "Kawaba Beer Weizen", ja: "川場ビール ヴァイツェン", zh: "川场啤酒 小麦啤", price: "$11.00", image: "img/drinks/kawaba-weizen.jpg" },
+          { en: "Kawaba Beer Amber Ale", ja: "川場ビール アンバーエール", zh: "川场啤酒 琥珀艾尔", price: "$11.00", image: "img/drinks/kawaba-amber-ale.jpg" },
+          { en: "Orion Draft Beer (Okinawa)", ja: "オリオン生ビール（沖縄）", zh: "Orion生啤（冲绳）", price: { glass: "$9.10", jug: "$34.80" }, image: "img/drinks/orion-draft.jpg" },
+          { en: "Orion Draft Beer × 2 Glasses", ja: "オリオン生ビール 2杯", zh: "Orion生啤 2杯", price: "$17.00", image: "img/drinks/orion-draft-2-glasses.jpg" },
+          { en: "Asahi Beer", ja: "アサヒビール", zh: "朝日啤酒", price: "$8.50", image: "img/drinks/asahi.jpg" },
+          { en: "Sapporo Beer", ja: "サッポロビール", zh: "札幌啤酒", price: "$8.50", image: "img/drinks/sapporo.jpg" },
+          { en: "Kirin Ichiban Shibori", ja: "キリン一番搾り", zh: "麒麟一番榨", price: "$9.00", image: "img/drinks/kirin-ichiban.jpg" },
+        ]},
+        { id: "sours", title: { en: "Sours & Chu-Hi", ja: "サワー・チューハイ", zh: "沙瓦·酎嗨" }, items: [
+          { en: "Lemon Sour", ja: "レモンサワー", zh: "柠檬沙瓦", price: "$14.90", image: "img/drinks/lemon-sour.jpg" },
+          { en: "Kiwi Sour", ja: "キウイサワー", zh: "奇异果沙瓦", price: "$14.90", image: "img/drinks/kiwi-sour.jpg" },
+          { en: "Calpis Sour", ja: "カルピスサワー", zh: "可尔必思沙瓦", price: "$14.90", image: "img/drinks/calpis-sour.jpg" },
+          { en: "Apple Chu-Hi", ja: "りんごチューハイ", zh: "苹果酎嗨", price: "$8.90", image: "img/drinks/apple-chuhi.jpg" },
+          { en: "Peach Chu-Hi", ja: "ももチューハイ", zh: "蜜桃酎嗨", price: "$8.90", image: "img/drinks/peach-chuhi.jpg" },
+          { en: "Yuzu Chu-Hi", ja: "ゆずチューハイ", zh: "柚子酎嗨", price: "$8.90", image: "img/drinks/yuzu-chuhi.jpg" },
+        ]},
+        { id: "cocktails", title: { en: "Cocktails", ja: "カクテル", zh: "鸡尾酒" }, items: [
+          { en: "Midori Colada", ja: "ミドリコラーダ", price: "$17.90", image: "img/drinks/midori-colada.jpg" },
+          { en: "Hinata", ja: "ひなた", price: "$17.90", image: "img/drinks/hinata.jpg" },
+          { en: "Melon Float", ja: "メロンフロート", zh: "蜜瓜冰淇淋苏打", price: "$11.90", image: "img/drinks/melon-float.jpg" },
+          { en: "Cassis Orange", ja: "カシスオレンジ", zh: "黑加仑橙", price: "$9.90", image: "img/drinks/cassis-orange.jpg" },
+          { en: "Ninja", ja: "ニンジャ", zh: "忍者", price: "$9.90", image: "img/drinks/ninja.jpg" },
+          { en: "Samurai", ja: "サムライ", zh: "武士", price: "$9.90", image: "img/drinks/samurai.jpg" },
+          { en: "Geisha", ja: "ゲイシャ", zh: "艺伎", price: "$9.90", image: "img/drinks/geisha.jpg" },
+          { en: "China Blue", ja: "チャイナブルー", zh: "中国蓝", price: "$9.90", image: "img/drinks/china-blue.jpg" },
+          { en: "Screwdriver", ja: "スクリュードライバー", zh: "螺丝起子", price: "$10.90", image: "img/drinks/screwdriver.jpg" },
+          { en: "Campari Orange", ja: "カンパリオレンジ", zh: "金巴利橙", price: "$9.90", image: "img/drinks/campari-orange.jpg" },
+          { en: "Cassis Ricky", ja: "カシスリッキー", zh: "黑加仑利基", price: "$10.90", image: "img/drinks/cassis-ricky.jpg" },
+          { en: "Cassis Mojito", ja: "カシスモヒート", zh: "黑加仑莫吉托", price: "$10.90", image: "img/drinks/cassis-mojito.jpg" },
+          { en: "Peach Daiquiri", ja: "ピーチダイキリ", zh: "蜜桃代基里", price: "$10.90", image: "img/drinks/peach-daiquiri.jpg" },
+          { en: "Vodka Soda", ja: "ウォッカソーダ", zh: "伏特加苏打", price: "$9.90", image: "img/drinks/vodka-soda.jpg" },
+        ]},
+        { id: "highball", title: { en: "Highball & Whisky", ja: "ハイボール・ウイスキー", zh: "嗨棒·威士忌" }, items: [
+          { en: "Yuzu Highball (330ml)", ja: "ゆずハイボール（330ml）", zh: "柚子嗨棒（330ml）", price: "$14.90", image: "img/drinks/yuzu-highball.jpg" },
+          { en: "Highball (Suntory Whisky)", ja: "サントリーハイボール", zh: "三得利威士忌嗨棒", price: "$12.00", image: "img/drinks/highball-suntory.jpg" },
+          { en: "Highball (Jack Soda)", ja: "ジャックハイボール", zh: "杰克丹尼嗨棒", price: "$9.90", image: "img/drinks/highball-jack.jpg" },
+          { en: "Jack Coke", ja: "ジャックコーク", zh: "杰克可乐", price: "$9.90", image: "img/drinks/jack-coke.jpg" },
+          { en: "Jack Ginger Ale", ja: "ジャックジンジャー", zh: "杰克姜汁汽水", price: "$9.90", image: "img/drinks/jack-ginger-ale.jpg" },
+          { en: "Rum Coke", ja: "ラムコーク", zh: "朗姆可乐", price: "$9.90", image: "img/drinks/rum-coke.jpg" },
+          { en: "Oolong Hi", ja: "ウーロンハイ", zh: "乌龙烧酎", price: "$9.00", image: "img/drinks/oolong-hi.jpg" },
+        ]},
+        { id: "sake", title: { en: "Sake", ja: "日本酒", zh: "日本清酒" }, items: [
+          { en: "Dassai 50 · Junmai Daiginjo", ja: "獺祭 純米大吟醸50", zh: "獭祭50 纯米大吟酿", price: "$74.80", image: "img/drinks/dassai-50.jpg" },
+          { en: "Nanbu Bijin · Tokubetsu Junmai (720ml)", ja: "南部美人 特別純米（720ml）", zh: "南部美人 特别纯米（720ml）", price: "$49.70", image: "img/drinks/nanbu-bijin.jpg" },
+          { en: "Imanishiki · Tokubetsu Junmai (720ml)", ja: "今錦 特別純米（720ml）", zh: "今锦 特别纯米（720ml）", price: "$46.80", image: "img/drinks/imanishiki.jpg" },
+          { en: "Onigoroshi Junmai (720ml)", ja: "鬼ごろし 純米（720ml）", zh: "鬼杀 纯米（720ml）", price: "$36.90", image: "img/drinks/onigoroshi.jpg" },
+          { en: "Cowboy Yamahai (300ml)", ja: "カウボーイ山廃（300ml）", zh: "牛仔山废（300ml）", price: "$34.80", image: "img/drinks/cowboy-yamahai.jpg" },
+          { en: "Chokara (Extra Dry)", ja: "超辛口", zh: "超辛口", price: "$15.90", image: "img/drinks/chokara.jpg" },
+          { en: "Matsusaka House Sake", ja: "松阪ハウス酒", zh: "松阪招牌清酒", price: { small: "$13.90" }, image: "img/drinks/house-sake.jpg" },   // ← Large price cut off in PDF
+          { en: "Kizakura", ja: "黄桜", zh: "黄樱", price: { small: "$13.90" }, image: "img/drinks/kizakura.jpg" },                                      // ← Large price cut off in PDF
+        ]},
+        { id: "shochu", title: { en: "Plum Wine & Shochu", ja: "梅酒・焼酎", zh: "梅酒·烧酒" }, items: [
+          { en: "Plum Wine", ja: "梅酒", zh: "梅酒", price: { glass: "$7.50" }, image: "img/drinks/plum-wine.jpg" },                    // ← Bottle price cut off in PDF
+          { en: "Matcha Plum Wine", ja: "抹茶梅酒", zh: "抹茶梅酒", price: { glass: "$8.50" }, image: "img/drinks/matcha-plum-wine.jpg" },  // ← Bottle price cut off in PDF
+          { en: "Yuzu Plum Wine", ja: "ゆず梅酒", zh: "柚子梅酒", price: { glass: "$8.50" }, image: "img/drinks/yuzu-plum-wine.jpg" },      // ← Bottle price cut off in PDF
+          { en: "Shochu · Kicchomu (Barley)", ja: "焼酎 吉四六（麦）", zh: "烧酒 吉四六（大麦）", price: { glass: "$16.50" }, image: "img/drinks/shochu-kicchomu.jpg" },          // ← Half-bottle price cut off
+          { en: "Shochu · Kurokirishima (Potato)", ja: "焼酎 黒霧島（芋）", zh: "烧酒 黑雾岛（红薯）", price: { bottle: "$64.90" }, image: "img/drinks/shochu-kurokirishima.jpg" }, // ← Half-bottle price cut off
+          { en: "Shochu · iichiko (Barley)", ja: "焼酎 いいちこ（麦）", zh: "烧酒 iichiko（大麦）", price: { bottle: "$75.00" }, image: "img/drinks/shochu-iichiko.jpg" },          // ← Half-bottle price cut off
+        ]},
+        { id: "mocktails", title: { en: "Mocktails", ja: "モクテル", zh: "无酒精鸡尾酒" }, items: [
+          { en: "Yuzu Sparkling", ja: "ゆずスパークリング", zh: "柚子气泡饮", price: "$8.90", image: "img/drinks/yuzu-sparkling.jpg" },
+          { en: "Lychee Berry Sparkling", ja: "ライチベリースパークリング", zh: "荔枝莓果气泡饮", price: "$8.90", image: "img/drinks/lychee-berry-sparkling.jpg" },
+          { en: "Kiwi Sparkling", ja: "キウイスパークリング", zh: "奇异果气泡饮", price: "$8.90", image: "img/drinks/kiwi-sparkling.jpg" },
+          { en: "Peach Purée Sparkling", ja: "ピーチピューレスパークリング", zh: "蜜桃果泥气泡饮", price: "$8.90", image: "img/drinks/peach-puree-sparkling.jpg" },
+          { en: "Raspberry Soda (1L jug)", ja: "ラズベリーソーダ（1Lジャグ）", zh: "覆盆子苏打（1升壶）", price: "$16.90", image: "img/drinks/raspberry-soda.jpg" },
+          { en: "Sunset", ja: "サンセット", zh: "日落", price: "$7.40", image: "img/drinks/sunset.jpg" },
+          { en: "Peach Fizz", ja: "ピーチフィズ", zh: "蜜桃气泡", price: "$7.40", image: "img/drinks/peach-fizz.jpg" },
+          { en: "Grenadine Tonic", ja: "グレナデントニック", zh: "红石榴汤力", price: "$7.40", image: "img/drinks/grenadine-tonic.jpg" },
+          { en: "Violet Lemon Soda", ja: "バイオレットレモンソーダ", zh: "紫罗兰柠檬苏打", price: "$7.40", image: "img/drinks/violet-lemon-soda.jpg" },
+          { en: "Violet Milk", ja: "バイオレットミルク", zh: "紫罗兰牛奶", price: "$7.40", image: "img/drinks/violet-milk.jpg" },
+          { en: "Butterfly", ja: "バタフライ", zh: "蝴蝶", price: "$7.40", image: "img/drinks/butterfly.jpg" },
+          { en: "White Blue", ja: "ホワイトブルー", zh: "白蓝", price: "$7.40", image: "img/drinks/white-blue.jpg" },
+          { en: "Kiwi Soda", ja: "キウイソーダ", zh: "奇异果苏打", price: "$7.40", image: "img/drinks/kiwi-soda.jpg" },
+          { en: "Kiwi Ale", ja: "キウイエール", zh: "奇异果艾尔", price: "$7.40", image: "img/drinks/kiwi-ale.jpg" },
+          { en: "Kiwi Mojito", ja: "キウイモヒート", zh: "奇异果莫吉托", price: "$7.40", image: "img/drinks/kiwi-mojito.jpg" },
+          { en: "Lychee Cranberry", ja: "ライチクランベリー", zh: "荔枝蔓越莓", price: "$7.40", image: "img/drinks/lychee-cranberry.jpg" },
+          { en: "China Blue (Mocktail)", ja: "チャイナブルー（ノンアル）", zh: "中国蓝（无酒精）", price: "$7.40", image: "img/drinks/china-blue-mocktail.jpg" },
+        ]},
+        { id: "soft", title: { en: "Soft Drinks & Tea", ja: "ソフトドリンク・お茶", zh: "软饮·茶" }, items: [
+          { en: "Hot Green Tea", ja: "温かい緑茶", zh: "热绿茶", price: "$2.90", image: "img/drinks/hot-green-tea.jpg" },
+          { en: "Yuzu Cha (hot)", ja: "柚子茶（ホット）", zh: "柚子茶（热）", price: "$6.90", image: "img/drinks/yuzu-cha.jpg" },
+          { en: "Matcha Latte", ja: "抹茶ラテ", zh: "抹茶拿铁", price: "$5.90", image: "img/drinks/matcha-latte.jpg" },
+          { en: "Cranberry Soda", ja: "クランベリーソーダ", zh: "蔓越莓苏打", price: "$5.20", image: "img/drinks/cranberry-soda.jpg" },
+          { en: "Fuji Apple Sparkling", ja: "富士りんごスパークリング", zh: "富士苹果气泡饮", price: { glass: "$4.10", jug: "$12.90" }, image: "img/drinks/fuji-apple-sparkling.jpg" },
+          { en: "Lemon Tea", ja: "レモンティー", zh: "柠檬茶", price: { glass: "$4.10", jug: "$12.90" }, image: "img/drinks/lemon-tea.jpg" },
+          { en: "Peach Tea", ja: "ピーチティー", zh: "蜜桃茶", price: { glass: "$4.10", jug: "$12.90" }, image: "img/drinks/peach-tea.jpg" },
+          { en: "Lychee Tea", ja: "ライチティー", zh: "荔枝茶", price: { glass: "$4.10", jug: "$12.90" }, image: "img/drinks/lychee-tea.jpg" },
+          { en: "Iced Oolong Tea", ja: "アイス烏龍茶", zh: "冰乌龙茶", price: { glass: "$4.10", jug: "$12.90" }, image: "img/drinks/iced-oolong-tea.jpg" },
+          { en: "Coke", ja: "コーラ", zh: "可乐", price: { glass: "$3.80", jug: "$12.60" }, image: "img/drinks/coke.jpg" },
+          { en: "Coke No Sugar", ja: "コーラ ゼロ", zh: "零度可乐", price: { glass: "$3.80", jug: "$12.60" }, image: "img/drinks/coke-no-sugar.jpg" },
+          { en: "Sprite", ja: "スプライト", zh: "雪碧", price: { glass: "$3.80", jug: "$12.60" }, image: "img/drinks/sprite.jpg" },
+          { en: "Calpis Water", ja: "カルピスウォーター", zh: "可尔必思", price: { glass: "$3.80", jug: "$12.60" }, image: "img/drinks/calpis-water.jpg" },
+          { en: "Soda Water", ja: "ソーダ水", zh: "苏打水", price: "$3.90", image: "img/drinks/soda-water.jpg" },
+          { en: "Ginger Ale", ja: "ジンジャーエール", zh: "姜汁汽水", price: "$3.90", image: "img/drinks/ginger-ale.jpg" },
+          { en: "Orange Juice", ja: "オレンジジュース", zh: "橙汁", price: "$3.80", image: "img/drinks/orange-juice.jpg" },
+          { en: "Apple Juice", ja: "アップルジュース", zh: "苹果汁", price: "$3.80", image: "img/drinks/apple-juice.jpg" },
+        ]},
+      ],
+    },
+  ],
+
+  // Social media (shown in "Find Us" and the footer)
+  social: [
+    { type: "instagram", label: "Instagram", url: "https://www.instagram.com/matsusakabackstreet/" },
+    { type: "facebook",  label: "Facebook",  url: "https://www.facebook.com/profile.php?id=100060388286543" },
+  ],
+
+  // UI labels (buttons, headings). {placeholders} are filled in automatically.
+  ui: {
+    navMenu:      { en: "Menu", ja: "メニュー", zh: "菜单" },
+    navBooking:   { en: "Booking", ja: "ご予約", zh: "预订" },
+    navVisit:     { en: "Hours & Location", ja: "営業時間・アクセス", zh: "营业时间与地址" },
+    bookNow:      { en: "Book Now", ja: "予約する", zh: "立即预订" },
+    viewMenu:     { en: "View Menu", ja: "メニューを見る", zh: "查看菜单" },
+    seeIncluded:  { en: "See what's included", ja: "食べ放題の内容を見る", zh: "查看放题内容" },
+    menuEyebrow:  { en: "Our Menu", ja: "Menu", zh: "Menu" },
+    menuTitle:    { en: "Grill it your way", ja: "好きなだけ、好きな焼き加減で。", zh: "想怎么烤，就怎么烤" },
+    bookEyebrow:  { en: "Reservations", ja: "Reservations", zh: "Reservations" },
+    bookTitle:    { en: "Book your table", ja: "お席のご予約", zh: "预订座位" },
+    bookOnline:   { en: "Book online", ja: "オンライン予約", zh: "在线预订" },
+    bookOnlineSub:{ en: "Choose date, time & party size", ja: "日時・人数を選んで予約", zh: "选择日期、时间和人数" },
+    textToBook:   { en: "Text us", ja: "SMSで問い合わせ", zh: "短信咨询" },
+    callToBook:   { en: "Call us", ja: "電話で問い合わせ", zh: "电话咨询" },
+    visitEyebrow: { en: "Visit Us", ja: "Access", zh: "Visit Us" },
+    visitTitle:   { en: "Hours & Location", ja: "営業時間・アクセス", zh: "营业时间与地址" },
+    tradingHours: { en: "Trading Hours", ja: "営業時間", zh: "营业时间" },
+    weekCaption:  { en: "This week at a glance", ja: "曜日別の営業時間", zh: "每周营业时间" },
+    findUs:       { en: "Find Us", ja: "店舗情報", zh: "店铺地址" },
+    openMaps:     { en: "Open in Google Maps", ja: "Google マップで開く", zh: "在 Google 地图中打开" },
+    phoneText:    { en: "Phone & Text", ja: "電話・SMS", zh: "电话·短信" },
+    call:         { en: "Call", ja: "電話", zh: "致电" },
+    text:         { en: "Text", ja: "SMS", zh: "短信" },
+    callText:     { en: "Call / Text", ja: "電話・SMS", zh: "电话/短信" },
+    address:      { en: "Address", ja: "住所", zh: "地址" },
+    lastOrder:    { en: "Last order", ja: "ラストオーダー", zh: "最后点餐" },
+    closed:       { en: "Closed", ja: "定休日", zh: "休息" },
+    sizes: {
+      glass:  { en: "Glass", ja: "グラス", zh: "杯" },
+      jug:    { en: "Jug", ja: "ジャグ", zh: "壶" },
+      bottle: { en: "Bottle", ja: "ボトル", zh: "瓶" },
+      small:  { en: "Small", ja: "小", zh: "小" },
+      large:  { en: "Large", ja: "大", zh: "大" },
+    },
+    followUs:     { en: "Follow us", ja: "SNS", zh: "关注我们" },
+    kidsLine:     { en: "Kids 5–10 {kids} · 0–4 {under5}", ja: "5〜10歳 {kids}・0〜4歳 {under5}", zh: "5–10岁 {kids} · 0–4岁 {under5}" },
+    tapEnlarge:   { en: "Tap to enlarge", ja: "タップで拡大", zh: "点击放大" },
+    originalMenu: { en: "Tap to enlarge", ja: "メニュー表（英語）· タップで拡大", zh: "英文原版菜单 · 点击放大" },
+    close:        { en: "Close", ja: "閉じる", zh: "关闭" },
+    checking:     { en: "Checking hours…", ja: "営業状況を確認中…", zh: "正在查询营业状态…" },
+    openNow:      { en: "Open now · {service} until {close} (L.O. {lo})", ja: "営業中 · {service} {close}まで（L.O. {lo}）", zh: "营业中 · {service}至 {close}（最后点餐 {lo}）" },
+    lastOrders:   { en: "Last orders taken · closes {close}", ja: "ラストオーダー終了 · {close}閉店", zh: "已停止点餐 · {close}打烊" },
+    closedNext:   { en: "Closed now · {service} opens {open}", ja: "準備中 · {service}は{open}から", zh: "休息中 · {service}{open}开始" },
+    closedTmrw:   { en: "Closed now · opens tomorrow {open}", ja: "準備中 · 明日{open}から営業", zh: "休息中 · 明天{open}开始营业" },
+    days:         { en: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], ja: ["日","月","火","水","木","金","土"], zh: ["周日","周一","周二","周三","周四","周五","周六"] },
+  },
+};
+/* ═══════════════════ END OF EDITABLE DATA ═══════════════════ */
+
+
+/* ---------- Icons (inline SVG, no external requests) ---------- */
+const ICONS = {
+  flame:'<path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-5.7-3.7-7.6-.4 1.6-1.3 2.8-2.5 3.4.4-3.3-.9-6.4-3.8-8.8.2 3.3-1.7 5.4-3.3 7.4C4.7 11.7 5 13.1 5 15c0 4.2 3 7 7 7Z"/><path d="M12 22c-1.8 0-3-1.3-3-3 0-1.8 1.4-2.8 2.2-4.2.6 1 1.7 1.6 1.7 1.6s1.1-.6 1.1-2c1 1 2 2.6 2 4.6 0 1.7-1.2 3-4 3Z"/>',
+  calendar:'<rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/>',
+  menu:'<path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4Z"/><path d="M8 9h8M8 13h8M8 17h5"/>',
+  pin:'<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  phone:'<path d="M5 3h3.5l1.8 4.6-2.3 1.4a11 11 0 0 0 7 7l1.4-2.3L21 15.5V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/>',
+  chat:'<path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/>',
+  nav:'<path d="m3 11 18-8-8 18-2-8Z"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+  moon:'<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/>',
+  timer:'<circle cx="12" cy="13.5" r="8"/><path d="M12 9v4.5l2.5 1.5M9.5 2.5h5"/>',
+  halal:'<path d="M12 2.5 4.5 5.5v6c0 4.7 3.2 8.6 7.5 10 4.3-1.4 7.5-5.3 7.5-10v-6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+  plate:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/>',
+  fish:'<path d="M3 12c3-4.5 7-6 10.5-6C18 6 21 9 21 12s-3 6-7.5 6C10 18 6 16.5 3 12Z"/><path d="M3 12 1 8.5M3 12l-2 3.5"/><circle cx="16.5" cy="10.5" r=".8" fill="currentColor"/>',
+  glass:'<path d="M5 4h14l-7 8Z"/><path d="M12 12v8M8 20h8"/>',
+  web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/>',
+  arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+  instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor"/>',
+  facebook:'<path fill="currentColor" stroke="none" d="M13.5 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/>',
+};
+const icon = (n, cls = "icon") =>
+  `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n] || ""}</svg>`;
+
+/* ---------- Helpers ---------- */
+const D = RESTAURANT_DATA, UI = D.ui;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const LANG_CODES = D.languages.map(l => l.code);
+let lang = "en";
+/** translate: plain value → as is; { en, ja, zh } → current language (fallback en) */
+const t = v => (v && typeof v === "object" && !Array.isArray(v)) ? (v[lang] ?? v.en ?? "") : (v ?? "");
+const fmt = (s, vars) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? "");
+const mins = s => { const [h, m] = s.split(":").map(Number); return h * 60 + m; };
+const fmtTime = s => {
+  if (lang !== "en") return s;   // 24h for ja / zh
+  let [h, m] = s.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12;
+  return `${h}:${String(m).padStart(2, "0")}${ap}`;
+};
+const isExternal = u => /^https?:/i.test(u);
+
+const LINKS = {
+  book: D.booking.url,
+  tel: `tel:${D.contact.phoneIntl}`,
+  sms: `sms:${D.contact.phoneIntl}${D.contact.smsBody ? `?&body=${encodeURIComponent(D.contact.smsBody)}` : ""}`,
+  maps: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(D.address.mapsQuery)}`,
+};
+
+/* ---------- Language ---------- */
+function detectLang() {
+  const q = new URLSearchParams(location.search).get("lang");
+  if (LANG_CODES.includes(q)) return q;
+  try { const s = localStorage.getItem("lang"); if (LANG_CODES.includes(s)) return s; } catch {}
+  for (const l of navigator.languages || [navigator.language || "en"]) {
+    const c = l.toLowerCase().slice(0, 2);
+    if (LANG_CODES.includes(c)) return c;
+  }
+  return "en";
+}
+function setLang(code) {
+  lang = code;
+  try { localStorage.setItem("lang", code); } catch {}
+  render(); updateStatus();
+}
+
+/* ---------- Render (safe to call again on language change) ---------- */
+let activeTab = D.menu[0].id;
+
+function render() {
+  const L = D.languages.find(l => l.code === lang);
+  document.documentElement.lang = L.htmlLang;
+  document.title = t(D.metaTitle);
+
+  const binds = {
+    name: esc(D.name),
+    brandName: `<small>${esc(t(D.tagline))}</small>${esc(D.shortName)}`,
+    concept: esc(t(D.concept)),
+    heroLead: esc(t(D.hero.lead)),
+    areaShort: esc(D.address.areaShort),
+    menuIntro: esc(t(D.menuIntro)),
+    menuNote: esc(t(D.menuNote)),
+    bookIntro: esc(t(D.booking.intro)),
+    bookTip: esc(t(D.booking.tip)),
+    address1: esc(D.address.line1),
+    address2: `${esc(D.address.line2)}<br>${esc(t(D.address.note))}`,
+    addressFull: `${esc(D.address.line1)},<br>${esc(D.address.line2)}`,
+    phoneDisplay: esc(D.contact.phoneDisplay),
+    promoEyebrow: esc(t(D.promo?.eyebrow)),
+    promoTitle: esc(t(D.promo?.title)),
+    promoText: esc(t(D.promo?.text)),
+  };
+  $$("[data-bind]").forEach(el => { el.innerHTML = binds[el.dataset.bind] ?? ""; });
+  $$("[data-t]").forEach(el => { el.textContent = t(UI[el.dataset.t]); });
+  $$("[data-t-label]").forEach(el => { el.setAttribute("aria-label", t(UI[el.dataset.tLabel])); });
+  $$("[data-link]").forEach(el => {
+    el.href = LINKS[el.dataset.link];
+    if (isExternal(el.href)) { el.target = "_blank"; el.rel = "noopener"; }
+  });
+  $$("[data-icon]").forEach(el => { el.outerHTML = icon(el.dataset.icon); });
+
+  // Language switcher (segmented on tablet/desktop, dropdown on phones)
+  $("#langSelect").innerHTML = D.languages.map(l =>
+    `<option value="${l.code}"${l.code === lang ? " selected" : ""}>${esc(l.label)}</option>`).join("");
+  $("#langSwitch").innerHTML = D.languages.map(l =>
+    `<button type="button" lang="${l.htmlLang}" data-lang="${l.code}" aria-pressed="${l.code === lang}">${esc(l.label)}</button>`).join("");
+
+  // Hero
+  $("#hero-title").innerHTML = esc(t(D.hero.title)).replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/\|/g, "<br>");
+  $("#heroTags").innerHTML = D.hero.tags.map(tg =>
+    `<span class="chip${tg.halal ? " halal" : ""}${tg.accent ? " accent" : ""}">${tg.halal ? icon("halal") : tg.icon ? icon(tg.icon) : ""}${esc(t(tg.text))}</span>`).join("");
+
+  // Info bar
+  $("#cards").innerHTML = D.highlights.map(h => `
+    <div class="stat${h.halal ? " is-halal" : ""}">
+      <span class="stat-icon">${icon(h.icon)}</span>
+      <span><span class="stat-label">${esc(t(h.label))}</span>
+      <span class="stat-value">${esc(t(h.value))}${h.suffix ? `<small> ${esc(h.suffix)}</small>` : ""}</span></span>
+    </div>`).join("");
+
+  // Promo poster
+  if (D.promo?.image && $("#promo")) {
+    const pp = $("#promoPoster");
+    pp.dataset.zoom = D.promo.image;
+    pp.setAttribute("aria-label", t(UI.tapEnlarge));
+    pp.innerHTML = `<img src="${esc(D.promo.image)}" alt="${esc(D.promo.alt)}" loading="lazy">`;
+    $("#promoPoints").innerHTML = (D.promo.points || []).map(p => `<li>${icon("check")}${esc(t(p))}</li>`).join("");
+  } else $("#promo")?.remove();
+
+  renderMenu();
+
+  // Booking options
+  const opts = [
+    { href: LINKS.book, ic: "web", title: t(UI.bookOnline), sub: t(UI.bookOnlineSub), primary: true },
+    { href: LINKS.sms, ic: "chat", title: t(UI.textToBook), sub: D.contact.phoneDisplay },
+    { href: LINKS.tel, ic: "phone", title: t(UI.callToBook), sub: D.contact.phoneDisplay },
+  ];
+  $("#bookGrid").innerHTML = opts.map(o => `
+    <a class="book-option${o.primary ? " primary" : ""}" href="${esc(o.href)}"${isExternal(o.href) ? ' target="_blank" rel="noopener"' : ""}>
+      <span class="card-icon">${icon(o.ic)}</span>
+      <span><b>${esc(o.title)}</b><span>${esc(o.sub)}</span></span>
+      ${icon("arrow", "icon arrow")}
+    </a>`).join("");
+
+  // Hours list (grouped by service)
+  const services = [...new Set(D.hours.map(h => t(h.service)))];
+  $("#hoursList").innerHTML = services.map(s => `
+    <div class="hours-block"><h4>${esc(s)}</h4>${D.hours.filter(h => t(h.service) === s).map(h => `
+      <div class="hours-row"><span class="days">${esc(t(h.daysLabel))}</span>
+        <span class="time">${fmtTime(h.open)} – ${fmtTime(h.close)}<span class="lo">${esc(t(UI.lastOrder))} ${fmtTime(h.lastOrder)}</span></span></div>`).join("")}
+    </div>`).join("");
+
+  // Week table (Mon → Sun), today highlighted
+  const today = sydneyNow().day, dn = t(UI.days);
+  $("#weekTable tbody").innerHTML = [1,2,3,4,5,6,0].map(d => {
+    const slots = D.hours.filter(h => h.days.includes(d)).map(h => `${fmtTime(h.open)}–${fmtTime(h.close)}`);
+    return `<tr class="${d === today ? "today" : ""}"><th scope="row">${esc(dn[d])}</th><td>${slots.join("<br>") || esc(t(UI.closed))}</td></tr>`;
+  }).join("");
+}
+
+const subState = {};   // selected course / drink category per tab, e.g. { buffet: "premium" }
+const subOptions = c => c.courses || (c.layout === "cards" ? c.groups : null);
+const currentSub = c => { const opts = subOptions(c); return opts && (opts.find(o => o.id === subState[c.id]) || opts[0]); };
+const imgSrc = u => esc(encodeURI(u));   // file names may contain spaces
+
+function renderMenu() {
+  $("#ways").innerHTML = (D.menuWays || []).map((w, i) => `
+    <button type="button" class="way${i ? " alt" : ""}" data-way="${esc(w.tab)}" aria-pressed="${w.tab === activeTab}">
+      <span class="way-icon">${icon(w.icon)}</span>
+      <span><b>${esc(t(w.title))}</b><span class="sub">${esc(t(w.sub))}</span></span>
+    </button>`).join("");
+  $("#tabs").setAttribute("aria-label", t(UI.navMenu));
+  $("#tabs").innerHTML = D.menu.map(c => `
+    <button class="tab" role="tab" id="tab-${c.id}" aria-controls="panel-${c.id}" aria-selected="${c.id === activeTab}" tabindex="${c.id === activeTab ? 0 : -1}">
+      ${icon(c.icon)}${esc(t(c.label))}</button>`).join("");
+
+  $("#panels").innerHTML = D.menu.map(c => {
+    const sel = currentSub(c);
+    let body = "";
+    if (c.courses) {
+      body = segHTML(c, c.courses.map(co => ({ id: co.id, label: t(co.name), meta: co.prices[0].value + (co.prices.length > 1 ? "~" : ""), featured: co.featured })), sel.id)
+        + courseHTML(sel)
+        + `<div class="menu-sub"><h3><span class="dot ${sel.featured ? "gold" : ""}"></span>${esc(t(sel.menu.title))}</h3>
+             ${t(sel.menu.note) ? `<p>${esc(t(sel.menu.note))}</p>` : ""}</div>`
+        + menuBlockHTML(sel.menu, c.icon);
+    } else if (c.layout === "cards") {
+      body = segHTML(c, c.groups.map(g => ({ id: g.id, label: t(g.title) })), sel.id, true)
+        + `<div class="drink-grid">${sel.items.map(it => `
+            <article class="drink">
+              ${it.image ? `<img src="${imgSrc(it.image)}" alt="${esc(t(it))}" loading="lazy">` : `<div class="drink-ph">${icon(c.icon)}</div>`}
+              <div class="drink-body">
+                <h4>${esc(t(it))}</h4>${lang !== "en" && t(it) !== it.en ? `<small lang="en">${esc(it.en)}</small>` : ""}
+                <p class="drink-price">${esc(fmtPrice(it.price))}</p>
+              </div>
+            </article>`).join("")}</div>`;
+    } else if (c.groups) {
+      body = menuBlockHTML(c, c.icon);
+    }
+    return `
+    <div class="panel" role="tabpanel" id="panel-${c.id}" aria-labelledby="tab-${c.id}" tabindex="0" ${c.id === activeTab ? "" : "hidden"}>
+      <div class="panel-intro"><div><h3>${esc(t(c.title))}</h3><p>${esc(t(c.description))}</p></div></div>
+      ${c.feature ? featureHTML(c.feature) : ""}
+      ${body}
+    </div>`;
+  }).join("");
+}
+
+/* Price: "$9.90" or { glass: "$9.10", jug: "$34.80" } → "Glass $9.10 · Jug $34.80" (translated) */
+const fmtPrice = p => !p ? "" : typeof p === "string" ? p
+  : Object.entries(p).map(([k, v]) => `${t(UI.sizes[k] ?? k)} ${v}`).join(" · ");
+
+/* Segmented switcher (courses / drink categories) */
+function segHTML(c, opts, selId, scroll) {
+  return `<div class="seg${scroll ? " scroll" : ""}" role="tablist" aria-label="${esc(t(c.title))}">${opts.map(o => `
+    <button type="button" role="tab" id="sub-${c.id}-${o.id}" data-cat="${c.id}" data-sub="${o.id}" aria-selected="${o.id === selId}"${o.featured ? ' class="featured"' : ""}>
+      ${esc(o.label)}${o.meta ? `<small>${esc(o.meta)}</small>` : ""}</button>`).join("")}</div>`;
+}
+
+/* A menu block = printed-menu image and/or item list, depending on detailLangs */
+const listIsShown = s => !s.detailLangs || s.detailLangs.includes(lang);
+const showsImage = s => !!s.menuImage && !(s.detailLangs && s.detailLangs.includes(lang));
+function menuBlockHTML(s, iconName) {
+  const sheet = showsImage(s) ? `
+    <figure class="menu-sheet"><button type="button" data-zoom="${imgSrc(s.menuImage)}" aria-label="${esc(t(UI.tapEnlarge))}">
+      <img src="${imgSrc(s.menuImage)}" alt="${esc(t(s.title))}" loading="lazy"></button>
+      <figcaption>${esc(t(UI.tapEnlarge))}</figcaption></figure>` : "";
+  if (!listIsShown(s)) return sheet;
+  return sheet + `
+    <div class="groups${s.compact ? " is-compact" : ""}">${s.groups.map(g => `
+      <div class="group"><h4>${esc(t(g.title))}</h4>${s.compact ? `
+        <ul class="items compact">${g.items.map(it =>
+          `<li>${esc(t(it))}${lang !== "en" && it.en && t(it) !== it.en ? `<small lang="en">${esc(it.en)}</small>` : ""}</li>`).join("")}</ul>` : `
+        <ul class="items">${g.items.map(it => `
+          <li class="item">
+            <div class="thumb">${it.image ? `<img src="${imgSrc(it.image)}" alt="${esc(t(it.name))}" loading="lazy">` : icon(iconName)}</div>
+            <div class="item-body">
+              <div class="item-top"><span class="item-name">${esc(t(it.name))}${(it.tags || []).map(tg => `<span class="tag">${esc(t(tg))}</span>`).join("")}</span>
+                ${it.price ? `<span class="item-price">${esc(it.price)}</span>` : ""}</div>
+              ${t(it.desc) ? `<p class="item-desc">${esc(t(it.desc))}</p>` : ""}
+            </div>
+          </li>`).join("")}</ul>`}
+        ${g.note ? `<p class="group-note">${esc(t(g.note))}</p>` : ""}</div>`).join("")}
+    </div>`;
+}
+function courseHTML(co) {
+  return `
+    <article class="course${co.featured ? " featured" : ""}">
+      <div class="course-main">
+        <div class="course-head">
+          <div><div class="course-eyebrow">${esc(t(co.eyebrow))}</div><div class="course-name">${esc(t(co.name))}</div></div>
+          ${co.badge ? `<span class="course-badge">${esc(t(co.badge))}</span>` : ""}
+        </div>
+        <p class="course-sum">${esc(t(co.summary))}</p>
+        ${co.tags?.length ? `<div class="course-tags">${co.tags.map(tg => `<span>${esc(t(tg))}</span>`).join("")}</div>` : ""}
+      </div>
+      <ul class="course-prices">${co.prices.map(p => `
+        <li><span class="cp-label">${esc(t(p.label))}${p.kids ? `<span class="cp-kids">${esc(fmt(t(UI.kidsLine), { kids: p.kids, under5: p.under5 }))}</span>` : ""}</span>
+          <span class="cp-price">${esc(p.value)}</span></li>`).join("")}
+      </ul>
+    </article>`;
+}
+function featureHTML(f) {
+  return `<div class="feature">
+    ${f.image ? `<div class="feature-media"><img src="${imgSrc(f.image)}" alt="${esc(t(f.title))}" loading="lazy"></div>` : ""}
+    <div class="feature-body">
+      ${f.badge ? `<span class="feature-badge">${esc(t(f.badge))}</span>` : ""}
+      <h3>${esc(t(f.title))}</h3>
+      <p class="feature-text">${esc(t(f.text))}</p>
+      <ul class="feature-list">${f.items.map(it => `
+        <li><span>${esc(t(it.name))}${lang !== "en" ? `<small lang="en">${esc(it.name.en)}</small>` : ""}</span><b>${esc(it.price)}</b></li>`).join("")}</ul>
+    </div></div>`;
+}
+
+/* ---------- Open / closed status (Sydney time) ---------- */
+function sydneyNow() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-AU", { timeZone: D.timeZone, weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .formatToParts(new Date()).map(x => [x.type, x.value]));
+  return { day: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday), m: (+p.hour) * 60 + (+p.minute) };
+}
+function updateStatus() {
+  const { day, m } = sydneyNow();
+  const byOpen = (a, b) => mins(a.open) - mins(b.open);
+  const todays = D.hours.filter(h => h.days.includes(day)).sort(byOpen);
+  let text, on = false;
+  const cur = todays.find(h => m >= mins(h.open) && m < mins(h.close));
+  if (cur) {
+    on = m < mins(cur.lastOrder);
+    text = fmt(t(on ? UI.openNow : UI.lastOrders), { service: t(cur.service), close: fmtTime(cur.close), lo: fmtTime(cur.lastOrder) });
+  } else {
+    const next = todays.find(h => m < mins(h.open));
+    if (next) text = fmt(t(UI.closedNext), { service: t(next.service), open: fmtTime(next.open) });
+    else {
+      const first = D.hours.filter(h => h.days.includes((day + 1) % 7)).sort(byOpen)[0];
+      text = first ? fmt(t(UI.closedTmrw), { open: fmtTime(first.open) }) : t(UI.closed);
+    }
+  }
+  ["#heroDot", "#statusDot"].forEach(s => $(s).classList.toggle("on", on));
+  $("#heroStatus").textContent = text;
+  $("#statusText").textContent = text;
+}
+
+/* ---------- Interactions (bound once; elements are re-rendered) ---------- */
+function selectTab(id, focus) {
+  activeTab = id;
+  $$(".way").forEach(w => w.setAttribute("aria-pressed", w.dataset.way === id));
+  $$(".tab").forEach(tb => {
+    const on = tb.id === "tab-" + id;
+    tb.setAttribute("aria-selected", on); tb.tabIndex = on ? 0 : -1;
+    $("#" + tb.getAttribute("aria-controls")).hidden = !on;
+    if (on) { if (focus) tb.focus(); tb.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" }); }
+  });
+}
+function initInteractions() {
+  const tabsEl = $("#tabs");
+  tabsEl.addEventListener("click", e => { const tb = e.target.closest(".tab"); if (tb) selectTab(tb.id.slice(4)); });
+  tabsEl.addEventListener("keydown", e => {
+    const k = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!k) return;
+    e.preventDefault();
+    const ids = D.menu.map(c => c.id), i = ids.indexOf(activeTab);
+    selectTab(ids[(i + k + ids.length) % ids.length], true);
+  });
+  $("#ways").addEventListener("click", e => {
+    const w = e.target.closest("[data-way]"); if (!w) return;
+    selectTab(w.dataset.way);
+    $("#tabs").scrollIntoView({ block: "start", behavior: "smooth" });
+  });
+  $("#langSelect").addEventListener("change", e => setLang(e.target.value));
+  $("#langSwitch").addEventListener("click", e => { const b = e.target.closest("[data-lang]"); if (b && b.dataset.lang !== lang) setLang(b.dataset.lang); });
+
+  // Course / drink-category switcher (re-renders the menu, keeps focus on the pressed button)
+  $("#panels").addEventListener("click", e => {
+    const b = e.target.closest("[data-sub]"); if (!b) return;
+    subState[b.dataset.cat] = b.dataset.sub;
+    renderMenu();
+    const nb = $(`#sub-${b.dataset.cat}-${b.dataset.sub}`);
+    nb?.focus({ preventScroll: true }); nb?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  });
+
+  // Lightbox
+  const dlg = $("#lightbox");
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-zoom]");
+    if (b && dlg.showModal) { $("img", dlg).src = b.dataset.zoom; dlg.showModal(); }
+  });
+  dlg.addEventListener("click", e => { if (e.target === dlg || e.target.tagName === "BUTTON") dlg.close(); });
+
+  // Header background + hide CTA bar while the booking section is visible
+  const header = $(".header"), bar = $("#ctaBar");
+  new IntersectionObserver(([e]) => bar.classList.toggle("hide", e.isIntersecting), { threshold: .35 }).observe($("#book"));
+  const onScroll = () => header.classList.toggle("scrolled", scrollY > 24);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+}
+
+function renderStatic() {
+  $("#year").textContent = new Date().getFullYear();
+
+  // Social links
+  const social = D.social || [];
+  $("#socialRow").innerHTML = social.map(s =>
+    `<a class="btn ${s.type === "instagram" ? "btn-ig" : "btn-fb"}" href="${esc(s.url)}" target="_blank" rel="noopener">${icon(s.type)}${esc(s.label)}</a>`).join("");
+  $("#headerSocial").innerHTML = social.map(s =>
+    `<a class="soc ${esc(s.type)}" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}">${icon(s.type)}</a>`).join("");
+  $("#footerSocial").innerHTML = social.map(s =>
+    `<a class="${esc(s.type)}" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}">${icon(s.type)}</a>`).join("");
+
+  // Logo
+  $("#brandMark").outerHTML = D.logo
+    ? `<span class="brand-badge"><img class="brand-logo" src="${esc(encodeURI(D.logo))}" alt=""></span>`
+    : `<span class="brand-mark">${icon("flame")}</span>`;
+
+  // Hero background: looping muted video (skipped for reduced-motion / data-saver visitors)
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+  if (D.hero.video && !calm) {
+    $("#heroMedia").innerHTML = `<video autoplay muted loop playsinline preload="auto" aria-hidden="true"
+      ${D.hero.image ? `poster="${esc(D.hero.image)}"` : ""}><source src="${esc(D.hero.video)}" type="video/mp4"></video>`;
+    const v = $("#heroMedia video"); v.muted = true; v.play?.().catch(() => {});
+  } else if (D.hero.image) {
+    $("#heroMedia").innerHTML = `<img src="${esc(D.hero.image)}" alt="" fetchpriority="high">`;
+  }
+  if (D.address.showMapEmbed) {
+    $("#map").innerHTML = `<iframe title="Google Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://maps.google.com/maps?q=${encodeURIComponent(D.address.mapsQuery)}&z=17&output=embed"></iframe>`;
+  } else $("#map").remove();
+
+  // Structured data for search engines (generated from the same data)
+  const ld = document.createElement("script");
+  ld.type = "application/ld+json";
+  ld.textContent = JSON.stringify({
+    "@context": "https://schema.org", "@type": "Restaurant", name: D.name, description: D.concept.en ?? D.concept,
+    servesCuisine: ["Japanese", "Yakiniku", "BBQ"], telephone: D.contact.phoneIntl, priceRange: "$$", acceptsReservations: D.booking.url,
+    sameAs: (D.social || []).map(s => s.url),
+    address: { "@type": "PostalAddress", streetAddress: D.address.line1, addressLocality: "Haymarket", addressRegion: "NSW", postalCode: "2000", addressCountry: "AU" },
+    openingHoursSpecification: D.hours.map(h => ({ "@type": "OpeningHoursSpecification",
+      dayOfWeek: h.days.map(d => ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][d]), opens: h.open, closes: h.close })),
+  });
+  document.head.appendChild(ld);
+}
+
+/* ---------- Boot ---------- */
+lang = detectLang();
+render();
+updateStatus();
+setInterval(updateStatus, 60000);
+renderStatic();
+initInteractions();
+const deep = location.hash.match(/^#menu-(.+)$/);   // e.g. index.html#menu-sashimi opens that tab
+if (deep && D.menu.some(c => c.id === deep[1])) { selectTab(deep[1]); $("#menu").scrollIntoView(); }
+</script>
+</body>
+</html>

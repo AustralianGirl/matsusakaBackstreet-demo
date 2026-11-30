@@ -1,0 +1,13 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Source materials not used by the page (kept locally, not published)
+img/*Paddys Markets*
+img/*.HEIC
+img/IMG_3138 - Copy.jpg
+img/DRINK MENU AND PRICE.pdf
+img/icon.jpg
+img/logo.png
